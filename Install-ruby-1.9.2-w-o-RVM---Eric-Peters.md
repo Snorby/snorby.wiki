@@ -40,13 +40,18 @@ You should see something like this: ruby 1.9.2p0 (2010-08-18 revision
 Now create a symbolic link for ruby and gem program
 
 `$ sudo ln -s /usr/local/ruby/bin/ruby /usr/local/bin/ruby`
+
 `$ sudo ln -s /usr/local/ruby/bin/gem /usr/bin/gem`
+
 Ruby 1.9.2 is already includes Rubygems, so you do not have to install it.
 Now install the required gem packages, including Rails 3.:
 
 `$ sudo gem install tzinfo builder memcache-client rack rack-test erubis mail text-format bundler thor i18n sqlite3-ruby`
+
 `$ sudo gem install rack-mount --version=0.4.0`
+
 `$ sudo gem install rails --version 3.0.0`
+
 Check Rails version:
 
 `$ rails -v`
