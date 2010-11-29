@@ -1,15 +1,15 @@
 Snorby 2.0.0 Dependence Help. A few suggestions & tips incase you have installation issues.
 
-## Nokogiri
+# Nokogiri
 * libxml
 * libxslt
 
-## PDFkit & wkhtmltopdf
+# PDFkit & wkhtmltopdf
 
-## ImageMagick & rmagick
+# ImageMagick & rmagick
 
-## Snort
+# Snort
 
-## Barnyard
+# Barnyard
 
 
