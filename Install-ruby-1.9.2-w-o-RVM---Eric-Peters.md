@@ -5,18 +5,25 @@ Manager) and this will be built from source. This is valid for Ubuntu
 And possibly (not tested) on 64bit and older versions.
 
 We are going to need to install required files to compile Ruby
+
 `$ sudo apt-get install gcc g++ build-essential libssl-dev libreadline5-dev zlib1g-dev linux-headers-generic libsqlite3-dev`
 
 Now download Ruby 1.9.2 sources, unpack them and install:
 
 `$ wget ftp://ftp.ruby-lang.org//pub/ruby/1.9/ruby-1.9.2-p0.tar.gz`
+
 `$ tar -xvzf ruby-1.9.2-p0.tar.gz`
+
 `$ cd ruby-1.9.2-p0/`
+
 `$ ./configure --prefix=/usr/local/ruby`
+
 `$ make && sudo make install`
 
 Add path to binary Ruby files.
+
 `$ sudo gedit /etc/environment`
+
 You need to add in the PATH variable that path - /usr/local/ruby/bin,
 should look something like this:
 
