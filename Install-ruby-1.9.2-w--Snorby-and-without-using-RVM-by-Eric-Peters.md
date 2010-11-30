@@ -40,10 +40,6 @@ Install Gem Dependencies (we already installed bundler earlier)
 We are going to use the latest bleeding edge release via git. 
 <pre>git clone git://github.com/Snorby/snorby.git</pre> 
 
-Let's get one other dependency installed so we can export to PDF format
-<pre>gem install pdfkit
-pdfkit --install-wkhtmltopdf</pre>
-
 Run The Snorby Setup 
 <pre>rake snorby:setup</pre> 
 Note If you get the following error: No such file or directory - /root/snorby/tmp/snorby_packaged_uncompressed.js Create the following directories in the Snorby root dir: log/ &amp; tmp/ 
