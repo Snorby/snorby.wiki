@@ -1,1 +1,90 @@
-Coming Soon
+                                                                     
+                                                                     
+                                                                     
+                                             
+Let’s install Ruby 1.9.2 and Rails 3 stable on Ubuntu. I’m going to use just one Ruby version so I'm not going to use RVM (Ruby Version Manager) and this will be built from source. This is valid for Ubuntu 10.04, 32 bit. And possibly (not tested) on 64bit and older versions. 
+
+We are going to need to install required files to compile Ruby 
+<pre>sudo apt-get install gcc g++ build-essential libssl-dev libreadline5-dev zlib1g-dev linux-headers-generic libsqlite3-dev libxslt-dev libxml2-dev xz-utils imagemagick</pre> 
+Now download Ruby 1.9.2 sources, unpack them and install: 
+<pre>wget ftp://ftp.ruby-lang.org//pub/ruby/1.9/ruby-1.9.2-p0.tar.gz $ tar -xvzf ruby-1.9.2-p0.tar.gz $ cd ruby-1.9.2-p0/ $ ./configure --prefix=/usr/local/ruby $ make &amp;&amp; sudo make install</pre> 
+Add path to binary Ruby files.&nbsp;You need to add in the PATH variable that path - /usr/local/ruby/bin, should look something like this: 
+<pre>sudo gedit /etc/environment
+
+PATH="/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/ruby/bin"</pre> 
+Then run the source command for the file /etc/environment to apply changes. 
+<pre>source /etc/environment</pre> 
+Now check is Ruby installed properly:&nbsp;You should see something like this:''ruby 1.9.2p0 (2010-08-18 revision 29036) [x86_64-linux]&nbsp;'' 
+<pre>ruby -v</pre> 
+Now create a symbolic link for ruby and gem program 
+<pre>sudo ln -s /usr/local/ruby/bin/ruby /usr/local/bin/ruby
+
+sudo ln -s /usr/local/ruby/bin/gem /usr/bin/gem</pre> 
+Ruby 1.9.2 is already includes Rubygems, so you do not have to install it. 
+
+Now install the required gem packages, including Rails 3.: 
+<pre>sudo gem install tzinfo builder memcache-client rack rack-test erubis mail text-format bundler thor i18n sqlite3-ruby
+
+sudo gem install rack-mount --version=0.4.0
+
+sudo gem install rails --version 3.0.0</pre> 
+Check Rails version: 
+<pre>rails -v</pre> 
+You should see the version number 3.0.0. Otherwise, try to execute command source /etc/environment and enter rails -v command once again. 
+
+<br> 
+
+For Snorby we need one more program that's not in apt&nbsp;[[Javascript:void(0);/*1291141749184*/|wkhtmltoimage]]&nbsp;Download the version the fits your architecture. The extract and copy it /usr/bin. 
+<pre>sudo unxz wkhtmltoimage-0.10.0_rc1-static.tar.lzma
+
+cp  wkhtmltoimage /usr/bin/</pre> 
+Install Gem Dependencies (we already installed bundler earlier) 
+<pre>bundle install
+</pre> 
+We are going to use the latest bleeding edge release via git. 
+<pre>git clone git://github.com/Snorby/snorby.git</pre> 
+Install Gem Dependencies (inside the root Snorby directory) 
+<pre>bundle install</pre> 
+Run The Snorby Setup 
+<pre>rake snorby:setup</pre> 
+Note If you get the following error: No such file or directory - /root/snorby/tmp/snorby_packaged_uncompressed.js Create the following directories in the Snorby root dir: log/ &amp; tmp/ 
+<pre>mkdir log
+
+mkdir tmp</pre> 
+Edit The Snorby Configuration File, this should be self&nbsp;explanatory. 
+<pre>gedit snorby/config/snorby_config.yml</pre> 
+Edit The Snorby Mail Configurations 
+<pre>gedit snorby/initializers/mail_config.rb</pre> 
+One thing we have to check and make sure there is only one version of the&nbsp;i18n gem installed. We will want to remove the 0.5.0 version. 
+<pre>gem uninstall i18n
+
+Select gem to uninstall:
+1. i18n-0.4.2
+2. i18n-0.5.0
+3. All versions
+&gt; 2
+Successfully uninstalled i18n-0.5.0
+
+</pre> 
+One more file to edit and we should be done. We need to edit snorby/script/rails and change the first line to match your enviroment: eg.. 
+
+gedit script/rails 
+
+For my enviroment I replaced the first line&nbsp; 
+<pre>#!/usr/bin/env ruby</pre> 
+with 
+<pre>#!/usr/local/ruby/bin/ruby
+</pre> 
+Once all options have been configured we can now try and start it up. From the base Snorby dir run: 
+<pre>rails s
+</pre> 
+Make sure you start the Snorby Worker from the Administration page. Or if that fails to start the worker, we can start it by hand by a couple ways listed bellow. 
+<pre>ruby script/delayed_job start</pre> 
+or 
+<pre>rake jobs:work</pre> 
+or 
+<pre>rails c
+Loading development environment (Rails 3.0.3)
+irb(main):001:0&gt;Snorby::Worker.start
+</pre> 
+Note: If your sensor is not listed under sensors restart Snort and it should show up.
