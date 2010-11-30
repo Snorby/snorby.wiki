@@ -5,7 +5,7 @@
 Let’s install Ruby 1.9.2 and Rails 3 stable on Ubuntu. I’m going to use just one Ruby version so I'm not going to use RVM (Ruby Version Manager) and this will be built from source. This is valid for Ubuntu 10.04, 32 bit. And possibly (not tested) on 64bit and older versions. 
 
 We are going to need to install required files to compile Ruby 
-<pre>sudo apt-get install gcc g++ build-essential libssl-dev libreadline5-dev zlib1g-dev linux-headers-generic libsqlite3-dev libxslt-dev libxml2-dev xz-utils imagemagick</pre> 
+<pre>sudo apt-get install gcc g++ build-essential libssl-dev libreadline5-dev zlib1g-dev linux-headers-generic libsqlite3-dev libxslt-dev libxml2-dev imagemagick</pre> 
 Now download Ruby 1.9.2 sources, unpack them and install: 
 <pre>wget ftp://ftp.ruby-lang.org//pub/ruby/1.9/ruby-1.9.2-p0.tar.gz $ tar -xvzf ruby-1.9.2-p0.tar.gz $ cd ruby-1.9.2-p0/ $ ./configure --prefix=/usr/local/ruby $ make &amp;&amp; sudo make install</pre> 
 Add path to binary Ruby files.&nbsp;You need to add in the PATH variable that path - /usr/local/ruby/bin, should look something like this: 
@@ -34,15 +34,17 @@ You should see the version number 3.0.0. Otherwise, try to execute command sourc
 
 <br> 
 
-For Snorby we need one more program that's not in apt&nbsp; wkhtmltoimage http://code.google.com/p/wkhtmltopdf/ Download the version the fits your architecture. Then extract and copy it /usr/bin. 
-<pre>sudo unxz wkhtmltoimage-0.10.0_rc1-static.tar.lzma
-
-cp  wkhtmltoimage /usr/bin/</pre> 
 Install Gem Dependencies (we already installed bundler earlier) 
 <pre>bundle install
 </pre> 
 We are going to use the latest bleeding edge release via git. 
 <pre>git clone git://github.com/Snorby/snorby.git</pre> 
+
+<pre>gem install pdfkit
+pdfkit --install-wkhtmltopdf</pre>
+
+Edit snorby/config/application.rb line #23 and add the following line
+<pre> /usr/local/bin/wkhtmltopdf</pre>
 
 Run The Snorby Setup 
 <pre>rake snorby:setup</pre> 
