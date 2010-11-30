@@ -34,7 +34,7 @@ You should see the version number 3.0.0. Otherwise, try to execute command sourc
 
 <br> 
 
-For Snorby we need one more program that's not in apt&nbsp;[[Javascript:void(0);/*1291141749184*/|wkhtmltoimage]]&nbsp;Download the version the fits your architecture. The extract and copy it /usr/bin. 
+For Snorby we need one more program that's not in apt&nbsp; wkhtmltoimage http://code.google.com/p/wkhtmltopdf/ Download the version the fits your architecture. Then extract and copy it /usr/bin. 
 <pre>sudo unxz wkhtmltoimage-0.10.0_rc1-static.tar.lzma
 
 cp  wkhtmltoimage /usr/bin/</pre> 
