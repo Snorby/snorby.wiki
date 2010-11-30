@@ -1,3 +1,2 @@
-## Documentation and Wiki
- * Eric Peters
- * nullthreat
+ * Eric Peters (Documentation and Wiki)
+ * nullthreat (Documentation)
