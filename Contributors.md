@@ -1,2 +1,2 @@
  * Eric Peters (Documentation and Wiki)
- * nullthreat (Documentation)
+ * Elliott Cutright aka Nullthreat (Documentation)
