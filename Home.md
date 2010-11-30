@@ -8,10 +8,10 @@ Welcome to the snorby wiki! *Bare with us, this wiki is a work in progress.*
 
 ###Helpful links
 
-* <b>Official Website:</b> http://www.snorby.org
-* <b>Snort Official Website:</b> http://www.snort.org
-* <b>Snort User Group:</b> http://groups.google.com/group/snorby
-* <b>IRC:</b> #snorby - irc.freenode.net
+[[Official Website|http://www.snorby.org]]
+[[Snort Official Website|http://www.snort.org]]
+[[Snort User Group|http://groups.google.com/group/snorby]]
+<b> IRC #snorby - irc.freenode.net</b>
 
 <b>Before contacting me directly, please read:</b>
 
