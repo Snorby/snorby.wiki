@@ -43,8 +43,7 @@ Install Gem Dependencies (we already installed bundler earlier)
 </pre> 
 We are going to use the latest bleeding edge release via git. 
 <pre>git clone git://github.com/Snorby/snorby.git</pre> 
-Install Gem Dependencies (inside the root Snorby directory) 
-<pre>bundle install</pre> 
+
 Run The Snorby Setup 
 <pre>rake snorby:setup</pre> 
 Note If you get the following error: No such file or directory - /root/snorby/tmp/snorby_packaged_uncompressed.js Create the following directories in the Snorby root dir: log/ &amp; tmp/ 
