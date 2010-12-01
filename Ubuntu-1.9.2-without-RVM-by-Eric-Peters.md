@@ -34,11 +34,12 @@ You should see the version number 3.0.0. Otherwise, try to execute command sourc
 
 <br> 
 
+Create a directory for the snorby files and change to that directory, then download the latest bleeding edge release via git.
+<pre>git clone git://github.com/Snorby/snorby.git</pre> 
+
 Install Gem Dependencies (we already installed bundler earlier) 
 <pre>bundle install
 </pre> 
-We are going to use the latest bleeding edge release via git. 
-<pre>git clone git://github.com/Snorby/snorby.git</pre> 
 
 Run The Snorby Setup 
 <pre>rake snorby:setup</pre> 
