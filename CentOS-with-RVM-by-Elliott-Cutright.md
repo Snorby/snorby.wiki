@@ -23,7 +23,7 @@ Acquire Snorby 2:
 	-git clone git://github.com/Snorby/snorby.git
 	-git pull
 
-- Install Bundler
+Install Bundler:
 	- gem install bundler
 
 Install Snorby2 pre-req gems:
