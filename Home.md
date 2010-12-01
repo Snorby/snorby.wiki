@@ -4,6 +4,8 @@ Welcome to the snorby wiki! *Bare with us, this wiki is a work in progress.*
 
 [[Install instructions for Ubuntu|Ubuntu 1.9.2 without RVM by Eric Peters]]
 
+[[CentOS-with-RVM-by-Elliott-Cutright||CentOS/RHEL Install Notes w/RVM]]
+
 [[Install help and notes|Installation Help]]
 
 ###Helpful links
