@@ -1,9 +1,6 @@
 Quick Notes: Snorby2 Install CentOS
 
 Install Pre-Reqs: (you may need more, these worked for my system)
-Quick Notes: Snorby2 Install CentOS
-
-Install Pre-Reqs: (you may need more, these worked for my system)
 	yum install libxml2 libxml2-devel libxslt libxslt-devel jasper-devel libtool-ltdl
 
 Install ImageMagick:
