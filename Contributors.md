@@ -3,5 +3,5 @@
  * Elliott Cutright aka Nullthreat (Documentation)
 
 # Core Team
- * Dustin Webber
- * Jason Meller
+ * Dustin Webber (design, backend)
+ * Jason Meller (InstaSnorby VM)
