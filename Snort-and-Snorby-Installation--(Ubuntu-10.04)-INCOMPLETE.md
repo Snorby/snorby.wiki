@@ -1,4 +1,3 @@
-
 This guide will show you how to fully install & configure the Snort Intrusion Detection System (IDS) with Barnyard 2 to work with the new Snorby 2.0 on Ubuntu 10.04.
 
 This guide assumes you have a bare-bones Ubuntu Server installation
@@ -109,6 +108,20 @@ mkdir /var/log/barnyard2
 chmod 666 /var/log/barnyard2
 touch  /var/log/snort/barnyard2.waldo
 chown snort:snort /var/log/snort/barnyard2.waldo
+</pre>
+
+Now let's install Apache and Passenger
+<pre>
+gem install --no-ri --no-rdoc --version 2.2.15 passenger
+/usr/local/lib/ruby/gems/1.9.1/gems/passenger-2.2.15/bin/passenger-install-apache2-module -a
+echo "LoadModule passenger_module /usr/local/lib/ruby/gems/1.9.1/gems/passenger-2.2.15/ext/apache2/mod_passenger.so" > /etc/apache2/mods-available/passenger.load
+echo "<IfModule mod_passenger.c>" > /etc/apache2/mods-available/passenger.conf
+echo "   PassengerRoot /usr/local/lib/ruby/gems/1.9.1/gems/passenger-2.2.15" >> /etc/apache2/mods-available/passenger.conf
+echo "   PassengerRuby /usr/local/bin/ruby" >> /etc/apache2/mods-available/passenger.conf
+echo "</IfModule>" >> /etc/apache2/mods-available/passenger.conf
+a2enmod passenger
+a2enmod rewrite
+a2enmod ssl
 </pre>
 
 
