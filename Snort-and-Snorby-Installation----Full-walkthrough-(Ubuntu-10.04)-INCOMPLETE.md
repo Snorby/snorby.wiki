@@ -1,5 +1,3 @@
-Snort & Snorby - Installation - Full Walkthrough
-====================
 
 This guide will show you how to fully install & configure the Snort Intrusion Detection System (IDS) with Barnyard 2 to work with the new Snorby 2.0 on Ubuntu 10.04.
 
