@@ -2,6 +2,7 @@ This document is intended to provide direction on how to install Snorby 2.0 (Sno
 
 **Requirements:**
    Apache, MySQL, Snort, Barnyard2
+
 **Package pre-reqs:**
    gcc, openssl, openssl-devel, fontconfig-devel, libtool-ltdl-devel, xz 
 
@@ -46,7 +47,7 @@ We should now have a 'snorby' directory in the location which we ran the above c
 **Gem bundler**
 
 Now install bundler which is a Ruby application (gem) dependency manager. (i.e. yum for gems):
-http://gembundler.com/
+[[http://gembundler.com/]]
 
 @gem install bundler@
 
@@ -56,7 +57,7 @@ Install Snorby 2 required gems. This needs to be ran from the snorby root direct
 @bundle install@
 
 **Phusion Passenger**
-Install the Phusion Passenger gem aka mod_rails. This provides us with an Apache module we'll use deploy the Snorby application: http://www.modrails.com/
+Install the Phusion Passenger gem aka mod_rails. This provides us with an Apache module we'll use deploy the Snorby application: [[http://www.modrails.com/]]
 
 @gem install passenger –-no-rdoc –-no-ri @
 
@@ -80,3 +81,52 @@ Additionally we'll need to create a virtual host for the Snorby application. Add
          @Options -MultiViews            # <-- MultiViews must be turned off@
       @</Directory>@
    @</VirtualHost>@
+
+**Database**
+When building Snorby it attempts to create a DB in MySQL. To make sure this happens correctly we need to set our MySQL credentials in '/snorbyRoot/config/database.yml'. Set the following per your MySQL installation:
+
+@snorby: &snorby@
+  @adapter: mysql@
+  @username: snorby@
+  @password: snorby@
+  @host: localhost@
+
+**Snorby Install**
+Now we need to install/make Snorby. From your snorby root run the following:
+
+@rake snorby:setup@
+
+Snorby is now built and almost ready for use. Before using Snorby we'll want to create a snorby specific user in MySQL that has appropriate access to the snorby DB. 
+
+@mysql -u username -p@
+@use snorby;@
+@grant all privileges on *.* to 'username'@'localhost';@
+
+We'll again need to modify the snorby database.yml file and set the credentials based on the user we just created. 
+
+Up until now I've done all of my building and installing in '/opt/snorby'. In order to make Snorby available to Apache I'll move snorby to '/var/www/'. We can then set our virtual host to use '/var/www/snorby/public/' as it's root. (we did this just after the passenger install)
+
+@cp -rf /var/www/@
+
+We can now start or restart apache and try hitting the Snorby application via http://xxx.xxx.xxx.xxx.
+
+**Errors**
+Upon hitting Snorby for the first time you may receive the following error:
+
+@"http://github.com/mephux/ezprint.git (at rails3) is not checked out. Please run `bundle install` (Bundler::GitError)"@
+
+If so, simply issue the following from your Snorby root directory:
+
+@bundle pack@
+@bundle install –path vender/cache@
+
+This issue was addressed on Github and is still available for reference under the closed issues.
+[[https://github.com/Snorby/snorby/issues/closed]]
+
+**Export to PDF**
+In order to use the export to PDF functionality we'll need to grab 'wkhtmltopdf'. http://code.google.com/p/wkhtmltopdf/
+wget http://wkhtmltopdf.googlecode.com/files/wkhtmltopdf-0.10.0_rc1-static-amd64.tar.lzma
+xz -d wkhtmltopdf-0.10.0_rc1-static-amd64.tar.lzma
+tar -xvf wkhtmltopdf-0.10.0_rc1-static-amd64.tar
+cp wkhtmltopdf-amd64 /usr/local/bin/wkhtmltopdf
+**This was done in this fashion because using PDFkit seems to be broken. Upon running 'pdfkit –install-wkhtmltopdf' we receive an error - ' File format not recognized'
