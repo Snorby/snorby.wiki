@@ -8,8 +8,8 @@ This document is intended to provide direction on how to install Snorby 2.0 (Sno
 **ImageMagick**
 Due to the CentOS repos having a fairly old version of ImageMagick we'll need to pull down ImageMagick and it's associated devel package directly from imagemagick.org:
 
-   @wget http://www.imagemagick.org/download/linux/CentOS/x86_64/ImageMagick-6.6.6-3.x86_64.rpm@
-   @wget http://www.imagemagick.org/download/linux/CentOS/x86_64/ImageMagick-devel-6.6.6-3.x86_64.rpm@
+@wget http://www.imagemagick.org/download/linux/CentOS/x86_64/ImageMagick-6.6.6-3.x86_64.rpm@
+@wget http://www.imagemagick.org/download/linux/CentOS/x86_64/ImageMagick-devel-6.6.6-3.x86_64.rpm@
 
 Install the ImageMagick packages via YUM to resolve dependencies:
 
@@ -33,3 +33,19 @@ Extract the archive and compile the Ruby source.
 In order to pull down the Snorby 2 code you'll need git. This doesn't appear to be in the default CentOS repos so we can use the rpmforge repo. 
 
    @yum install git@
+
+**Download Snorby 2**
+
+Grab Snorby 2 and then update to make sure we have the latest code:
+
+@git clone git://github.com/Snorby/snorby.git@
+@git pull@
+
+We should now have a 'snorby' directory in the location which we ran the above commands.
+
+**Gem bundler**
+
+Now install bundler which is a Ruby application (gem) dependency manager. (i.e. yum for gems):
+http://gembundler.com/
+
+@gem install bundler@
