@@ -59,7 +59,7 @@ Install Snorby 2 required gems. This needs to be ran from the snorby root direct
 **Phusion Passenger**
 Install the Phusion Passenger gem aka mod_rails. This provides us with an Apache module we'll use deploy the Snorby application: [[http://www.modrails.com/]]
 
-@gem install passenger –-no-rdoc –-no-ri @
+@gem install passenger –-no-rdoc –-no-ri@
 
 Once the gem is installed we'll need to build the Apache module. This will likely point out some missing packages which you should install as needed. 
 
@@ -124,9 +124,11 @@ This issue was addressed on Github and is still available for reference under th
 [[https://github.com/Snorby/snorby/issues/closed]]
 
 **Export to PDF**
-In order to use the export to PDF functionality we'll need to grab 'wkhtmltopdf'. http://code.google.com/p/wkhtmltopdf/
-wget http://wkhtmltopdf.googlecode.com/files/wkhtmltopdf-0.10.0_rc1-static-amd64.tar.lzma
-xz -d wkhtmltopdf-0.10.0_rc1-static-amd64.tar.lzma
-tar -xvf wkhtmltopdf-0.10.0_rc1-static-amd64.tar
-cp wkhtmltopdf-amd64 /usr/local/bin/wkhtmltopdf
+In order to use the export to PDF functionality we'll need to grab 'wkhtmltopdf'. [[http://code.google.com/p/wkhtmltopdf/]]
+
+@wget http://wkhtmltopdf.googlecode.com/files/wkhtmltopdf-0.10.0_rc1-static-amd64.tar.lzma@
+@xz -d wkhtmltopdf-0.10.0_rc1-static-amd64.tar.lzma@
+@tar -xvf wkhtmltopdf-0.10.0_rc1-static-amd64.tar@
+@cp wkhtmltopdf-amd64 /usr/local/bin/wkhtmltopdf@
+
 **This was done in this fashion because using PDFkit seems to be broken. Upon running 'pdfkit –install-wkhtmltopdf' we receive an error - ' File format not recognized'
