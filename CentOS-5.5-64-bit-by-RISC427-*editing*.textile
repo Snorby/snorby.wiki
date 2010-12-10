@@ -3,7 +3,7 @@ This document is intended to provide direction on how to install Snorby 2.0 (Sno
 **Requirements:**
    Apache, MySQL, Snort, Barnyard2
 **Package pre-reqs:**
-   gcc, openssl, openssl-devel, fontconfig-devel, libtool-ltdl-devel, xz, 
+   gcc, openssl, openssl-devel, fontconfig-devel, libtool-ltdl-devel, xz 
 
 **ImageMagick**
 Due to the CentOS repos having a fairly old version of ImageMagick we'll need to pull down ImageMagick and it's associated devel package directly from imagemagick.org:
@@ -12,4 +12,24 @@ Due to the CentOS repos having a fairly old version of ImageMagick we'll need to
 @wget http://www.imagemagick.org/download/linux/CentOS/x86_64/ImageMagick-devel-6.6.6-3.x86_64.rpm@
 
 Install the ImageMagick packages via YUM to resolve dependencies:
-yum install ImageMagick-6.6.6-3.x86_64.rpm ImageMagick-devel-6.6.6-3.x86_64.rpm –nogpgcheck
+
+@yum install ImageMagick-6.6.6-3.x86_64.rpm ImageMagick-devel-6.6.6-3.x86_64.rpm –nogpgcheck@
+
+**Ruby**
+
+Again the CentOS repos have an old version of Ruby so we'll need to grab the Ruby source directory from ruby-lang.org:
+
+@wget ftp://ftp.ruby-lang.org/pub/ruby/1.9/ruby-1.9.2-p0.tar.gz@
+
+Extract the archive and compile the Ruby source.
+
+@tar -xvzf ruby-1.9.2-p0.tar.gz@
+@cd ruby-1.9.2-p0@
+@./configure@
+@make && make install@
+
+**git**
+
+In order to pull down the Snorby 2 code you'll need git. This doesn't appear to be in the default CentOS repos so we can use the rpmforge repo. 
+
+@yum install git@
