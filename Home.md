@@ -6,6 +6,8 @@ Welcome to the snorby wiki! *Bare with us, this wiki is a work in progress.*
 
 [[Install help and notes|Installation Help]]
 
+[[Change Snort Barnyard interface on Snorby VM 0.5 |Change Snort Barnyard interface on Snorby VM 0.5]]
+
 ###Helpful links
 
 [[Official Website|http://www.snorby.org]]
