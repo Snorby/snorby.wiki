@@ -1,5 +1,5 @@
 This article is for changing the Snort and Barnyard interface. 
-System used: Snorby VM 0.5
+System used: Insta-Snorby 0.5
 
 ##Change the IP address on promiscuous interface. This is the one Snort will listen on.
 ###vim /etc/network/interfaces
