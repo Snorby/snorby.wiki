@@ -78,12 +78,16 @@ Once all options have been configured we can now try and start it up. From the b
 <pre>rails s
 </pre> 
 Make sure you start the Snorby Worker from the Administration page. Or if that fails to start the worker, we can start it by hand by a couple ways listed bellow. 
-<pre>ruby script/delayed_job start</pre> 
-or 
-<pre>rake jobs:work</pre> 
+<pre>
+ruby script/delayed_job start
+rails runner 'Snorby::Jobs::SensorCacheJob.new(false).perform; Snorby::Jobs::DailyCacheJob.new(false).perform'
+</pre>  
 or 
 <pre>rails c
 Loading development environment (Rails 3.0.3)
 irb(main):001:0&gt;Snorby::Worker.start
+irb(main):002:0&gt;Snorby::Jobs::SensorCacheJob.new(false).perform;
+irb(main):003:0&gt;Snorby::Jobs::DailyCacheJob.new(false).perform 
 </pre> 
+
 Note: If your sensor is not listed under sensors restart Snort and it should show up.
