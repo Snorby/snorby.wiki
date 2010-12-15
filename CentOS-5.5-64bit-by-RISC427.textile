@@ -100,7 +100,7 @@ Snorby is now built and almost ready for use. Before using Snorby we'll want to 
 
 @mysql -u username -p@
 @use snorby;@
-@grant all privileges on *.* to 'username'@'localhost'; @
+@grant all privileges on *.* to `username`@`localhost`;@
 
 We'll again need to modify the snorby database.yml file and set the credentials based on the user we just created. 
 
