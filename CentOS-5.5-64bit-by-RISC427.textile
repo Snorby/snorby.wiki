@@ -125,7 +125,6 @@ This issue was addressed on Github and is still available for reference under th
 
 **Export to PDF**
 In order to use the export to PDF functionality we'll need to grab 'wkhtmltopdf'. [[http://code.google.com/p/wkhtmltopdf/]]
-
 	wget http://wkhtmltopdf.googlecode.com/files/wkhtmltopdf-0.10.0_rc1-static-amd64.tar.lzma
 	xz -d wkhtmltopdf-0.10.0_rc1-static-amd64.tar.lzma
 	tar -xvf wkhtmltopdf-0.10.0_rc1-static-amd64.tar
