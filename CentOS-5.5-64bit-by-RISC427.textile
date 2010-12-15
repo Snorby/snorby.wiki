@@ -117,8 +117,8 @@ Upon hitting Snorby for the first time you may receive the following error:
 
 If so, simply issue the following from your Snorby root directory:
 
-	bundle pack
-	bundle install –path vender/cache
+	@bundle pack@
+	@bundle install –path vender/cache@
 
 This issue was addressed on Github and is still available for reference under the closed issues.
 [[https://github.com/Snorby/snorby/issues/closed]]
@@ -126,9 +126,9 @@ This issue was addressed on Github and is still available for reference under th
 **Export to PDF**
 In order to use the export to PDF functionality we'll need to grab 'wkhtmltopdf'. [[http://code.google.com/p/wkhtmltopdf/]]
 
-	wget http://wkhtmltopdf.googlecode.com/files/wkhtmltopdf-0.10.0_rc1-static-amd64.tar.lzma
-	xz -d wkhtmltopdf-0.10.0_rc1-static-amd64.tar.lzma
-	tar -xvf wkhtmltopdf-0.10.0_rc1-static-amd64.tar
-	cp wkhtmltopdf-amd64 /usr/local/bin/wkhtmltopdf
+	@wget http://wkhtmltopdf.googlecode.com/files/wkhtmltopdf-0.10.0_rc1-static-amd64.tar.lzma@
+	@xz -d wkhtmltopdf-0.10.0_rc1-static-amd64.tar.lzma@
+	@tar -xvf wkhtmltopdf-0.10.0_rc1-static-amd64.tar@
+	@cp wkhtmltopdf-amd64 /usr/local/bin/wkhtmltopdf@
 
 **This was done in this fashion because using PDFkit seems to be broken. Upon running 'pdfkit –install-wkhtmltopdf' we receive an error - ' File format not recognized'
