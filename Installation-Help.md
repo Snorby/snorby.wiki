@@ -17,5 +17,5 @@ Edit snorby/config/application.rb line #23 and add the following line
 
 # Barnyard
 
-
+# Installing on CenOS 5.5
 
