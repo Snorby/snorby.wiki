@@ -21,40 +21,53 @@ Edit snorby/config/application.rb line #23 and add the following line
 
 Here are my notes from a fresh CentOS 5.5 Install:
 
-*Install CentOS 5.5
+Install CentOS 5.5
         yum update
         yum install ncurses-devel readline-devel gcc-c++ httpd-devel mysql server openssl-devel mysql-devel curl-devel zlib-devel gcc libxml2-devel              libxslt-devel
-and all needed deps
-*download ruby from http://www.ruby-lang.org/en/downloads/
+
+Be sure to install all needed deps
+download ruby from http://www.ruby-lang.org/en/downloads/
 compile ruby with configure, make, make install
         cd ruby-source-dir/etc/openssl
         ruby extconf.rb
         make
         make install
-*execute: gem install rails
-*download and compile git from: http://www.kernel.org/pub/software/scm/git/    current ver = 1.7.3
-        configure, make, make install
-*download ImageMagick from source:
+
+        execute: gem install rails
+download and compile git from: http://www.kernel.org/pub/software/scm/git/    current ver = 1.7.3
+        ./configure
+        make
+        make install
+download ImageMagick from source:
         ftp://ftp.imagemagick.org/pub/ImageMagick/ImageMagick.tar.gz
         Currenlty need ver >= 6.6.4-5
-        configure, make, make install
-*execute: gem install rmagick
-*gem install passenger
-*execute:
-/usr/local/lib/ruby/gems/1.9.1/gems/passenger-3.0.2/bin/passenger-install-apache2-module    <- version # may change
-*Edit Apache conf:
-        DocumentRoot "/var/www/html/snorby/public/"
-        RailsBaseURI /var/www/html
-*cd to your apache document root directory
-        git clone http://github.com/Snorby/snorby.git  or git://github.com/Snorby/snorby.git
-*cd snorby (dir that was created in the doc root)
-*edit config/database.yml for db user account
+        ./configure
+        make
+        make install
+execute: gem install rmagick
+
+        gem install passenger
+execute:
+        /usr/local/lib/ruby/gems/1.9.1/gems/passenger-3.0.2/bin/passenger-install-apache2-module
+(above version # may change)
+Edit Apache conf:
+DocumentRoot "/var/www/html/snorby/public/"
+RailsBaseURI /var/www/html
+
+cd to your apache document root directory
+        git clone http://github.com/Snorby/snorby.git  or 
+        git://github.com/Snorby/snorby.git
+cd snorby (dir that was created in the doc root)
+edit config/database.yml for db user account
 back in document root snorby dir:
-*bundle install
-*rake snorby:setup
-* disable selinux: echo 0 >/selinux/enforce (re-enable after everything is working)
-* service httpd start
-* allow access though iptables: -A RH-Firewall-1-INPUT -s x.x.x.x -m tcp -p tcp --dport 443 -j ACCEPT (or port 80)
+        bundle install
+        rake snorby:setup
+disable selinux: 
+        echo 0 >/selinux/enforce
+(Be sure to re-enable after everything is working)
+Give it a test
+        service httpd start
+Allow access though iptables: -A RH-Firewall-1-INPUT -s x.x.x.x -m tcp -p tcp --dport 443 -j ACCEPT (or port 80)
 
 If any errors reference to ezprint:
                 from /var/www/html/snorby (or whatever your doc root is)
