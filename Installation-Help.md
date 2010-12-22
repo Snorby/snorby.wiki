@@ -43,6 +43,9 @@ Compile ruby with
         gem install rails
 
 Download and compile git from: http://www.kernel.org/pub/software/scm/git/    current ver = 1.7.3
+
+Untar and cd into the git dir
+
         ./configure
         make
         make install
@@ -50,16 +53,19 @@ Download and compile git from: http://www.kernel.org/pub/software/scm/git/    cu
 Download ImageMagick from source:
         wget ftp://ftp.imagemagick.org/pub/ImageMagick/ImageMagick.tar.gz
 Untar tarball, cd to ImageMagick dir
+
         ./configure
         make
         make install
 
-execute: gem install rmagick
+execute
 
+        gem install rmagick
         gem install passenger
 
 execute:
         /usr/local/lib/ruby/gems/1.9.1/gems/passenger-3.0.2/bin/passenger-install-apache2-module
+
 (above version # may change)
 
 Edit Apache conf:
