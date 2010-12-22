@@ -27,6 +27,8 @@ Install CentOS 5.5
 
 Be sure to install all needed deps
 
+Change the mysqld root password
+
 Download ruby from http://www.ruby-lang.org/en/downloads/
 
 Compile ruby with 
@@ -73,8 +75,7 @@ DocumentRoot "/var/www/html/snorby/public/"
 RailsBaseURI /var/www/html
 
 cd to your apache document root directory
-        git clone http://github.com/Snorby/snorby.git  or 
-        git://github.com/Snorby/snorby.git
+        git clone http://github.com/Snorby/snorby.git  or   git://github.com/Snorby/snorby.git
 
 cd snorby (dir that was created in the doc root)
 edit config/database.yml for db user account
