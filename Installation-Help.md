@@ -92,7 +92,7 @@ disable selinux:
         echo 0 >/selinux/enforce
 (Be sure to re-enable after everything is working)
 
-Give it a test
+Start Apache
         service httpd start
 Allow access though iptables: -A RH-Firewall-1-INPUT -s x.x.x.x -m tcp -p tcp --dport 443 -j ACCEPT (or port 80)
 
@@ -103,6 +103,6 @@ from /var/www/html/snorby (or whatever your doc root is)
 
 If any readline problems:
 
-                cd /root/ruby/ruby-1.9.2-p0/ext/readline
+                cd /ruby-source-dir/ext/readline
                 ruby extconf.rb
                 make install
