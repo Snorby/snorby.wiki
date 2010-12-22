@@ -22,11 +22,11 @@ Edit snorby/config/application.rb line #23 and add the following line
 Here are my notes from a fresh CentOS 5.5 Install:
 
 *Install CentOS 5.5
-yum update
-yum install ncurses-devel readline-devel gcc-c++ httpd-devel mysql server openssl-devel mysql-devel curl-devel zlib-devel gcc libxml2-devel libxslt-devel
+        yum update
+        yum install ncurses-devel readline-devel gcc-c++ httpd-devel mysql server openssl-devel mysql-devel curl-devel zlib-devel gcc libxml2-devel              libxslt-devel
 and all needed deps
 *download ruby from http://www.ruby-lang.org/en/downloads/
-        compile ruby with configure, make, make install
+compile ruby with configure, make, make install
         cd ruby-source-dir/etc/openssl
         ruby extconf.rb
         make
