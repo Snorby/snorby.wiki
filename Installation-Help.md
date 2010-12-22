@@ -40,7 +40,7 @@ Compile ruby with
         make
         make install
 
-        execute: gem install rails
+        gem install rails
 
 Download and compile git from: http://www.kernel.org/pub/software/scm/git/    current ver = 1.7.3
         ./configure
