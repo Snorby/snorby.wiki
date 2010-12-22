@@ -29,6 +29,8 @@ Be sure to install all needed deps
 
 Change the mysqld root password
 
+        /usr/bin/mysqladmin -u root password 'new-password'
+
 Download ruby from http://www.ruby-lang.org/en/downloads/
 
 Compile ruby with 
