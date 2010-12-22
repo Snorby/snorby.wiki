@@ -33,13 +33,15 @@ Change the mysqld root password
 
 Download ruby from http://www.ruby-lang.org/en/downloads/
 
+Untar and cd into the ruby source dir
+
 Compile ruby with 
 
         ./configure
         make
         make install
 
-        cd ruby-source-dir/etc/openssl
+        cd ext/openssl
         ruby extconf.rb
         make
         make install
