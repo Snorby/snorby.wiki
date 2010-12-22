@@ -28,6 +28,7 @@ Install CentOS 5.5
 Be sure to install all needed deps
 
 Download ruby from http://www.ruby-lang.org/en/downloads/
+
 Compile ruby with 
 
         ./configure
