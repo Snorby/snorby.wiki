@@ -106,3 +106,9 @@ If any readline problems:
                 cd /ruby-source-dir/ext/readline
                 ruby extconf.rb
                 make install
+
+Add to rc.local:
+
+                cd /var/www/snorby && /usr/local/bin/ruby script/delayed_job start
+                cd /var/www/snorby && /usr/local/bin/rails runner 'Snorby::Jobs::SensorCacheJob.new(false).perform; 
+Snorby::Jobs::DailyCacheJob.new(false).perform'
