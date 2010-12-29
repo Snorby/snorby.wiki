@@ -23,7 +23,7 @@ Here are my notes from a fresh CentOS 5.5 Install:
 
 Install CentOS 5.5
         yum update
-        yum install ncurses-devel readline-devel gcc-c++ httpd-devel mysql server openssl-devel mysql-devel curl-devel zlib-devel gcc libxml2-devel libxslt-devel
+        yum install ncurses-devel readline-devel gcc-c++ httpd-devel mysql-server openssl-devel mysql-devel curl-devel zlib-devel gcc libxml2-devel libxslt-devel
 
 Be sure to install all needed deps
 
