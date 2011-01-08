@@ -57,7 +57,7 @@ Edit The Snorby Configuration File, this should be self&nbsp;explanatory.
 Edit The Snorby Mail Configurations 
 <pre>gedit snorby/config/initializers/mail_config.rb</pre> 
 One thing we have to check and make sure there is only one version of the&nbsp;i18n gem installed. We will want to remove the 0.5.0 version. 
-<pre>gem uninstall i18n
+<pre>sudo gem uninstall i18n
 
 Select gem to uninstall:
 1. i18n-0.4.2
