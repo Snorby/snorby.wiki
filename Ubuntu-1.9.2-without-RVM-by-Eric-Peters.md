@@ -10,7 +10,7 @@ Now download Ruby 1.9.2 sources, unpack them and install:
 <pre>sudo wget ftp://ftp.ruby-lang.org//pub/ruby/1.9/ruby-1.9.2-p0.tar.gz
 tar -xvzf ruby-1.9.2-p0.tar.gz
 cd ruby-1.9.2-p0/
-sudo ./configure --prefix=/usr/local/ruby & sudo make &amp;&amp; sudo make install</pre> 
+sudo ./configure --prefix=/usr/local/ruby && sudo make &amp;&amp; sudo make install</pre> 
 Add path to binary Ruby files.&nbsp;You need to add in the PATH variable that path - /usr/local/ruby/bin, should look something like this: 
 <pre>sudo nano /etc/environment
 
