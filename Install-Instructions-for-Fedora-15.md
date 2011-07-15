@@ -2,7 +2,7 @@
                                                                     
                                                                      
                                              
-Install Ruby 1.9.2 and Rails 3 stable on Fedora.
+Install Ruby 1.9.2, Rails 3, an SQL server on Fedora.
 
 We are going to need to install required files to compile Ruby 
 <pre>sudo yum install ruby</pre> 
@@ -18,20 +18,26 @@ Install Gem Dependencies (we already installed bundler earlier)
 <pre>sudo yum install libxml2-devel libxslt-devel ImageMagick-devel</pre>
 <pre>bundle install</pre> 
 
+Edit config/database.yml to match your database server settings. Adapter will likely be either 'mysql' or 'postgres'.
+
+Run the database migration script:
+<pre>rake snorby:setup</pre>
+
+If you receive something like the following error, check your credentials in db/database.yml:
+
+ERROR 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+rake aborted!
+Access denied for user 'root'@'localhost' (using password: YES)
+
+
+If you want to change the IP that the management interface or the port, edit config/snorby_config.yml
+<pre>gedit snorby/config/snorby_config.yml</pre> 
 
 -------- below is everything from the Ubuntu install docs (untested, will finish this weekend) ----------
 
-Run The Snorby Setup 
-<pre>rake snorby:setup</pre> 
-Note If you get the following error: No such file or directory - /root/snorby/tmp/snorby_packaged_uncompressed.js Create the following directories in the Snorby root dir: log/ &amp; tmp/ 
-<pre>mkdir log
-
-mkdir tmp</pre> 
-
-Edit The Snorby Configuration File, this should be self&nbsp;explanatory. 
-<pre>gedit snorby/config/snorby_config.yml</pre> 
 Edit The Snorby Mail Configurations 
 <pre>gedit snorby/config/initializers/mail_config.rb</pre> 
+
 One thing we have to check and make sure there is only one version of the&nbsp;i18n gem installed. We will want to remove the 0.5.0 version. 
 <pre>sudo gem uninstall i18n
 
