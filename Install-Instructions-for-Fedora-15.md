@@ -33,35 +33,17 @@ Access denied for user 'root'@'localhost' (using password: YES)
 If you want to change the IP that the management interface or the port, edit config/snorby_config.yml
 <pre>gedit snorby/config/snorby_config.yml</pre> 
 
--------- below is everything from the Ubuntu install docs (untested, will finish this weekend) ----------
-
 Edit The Snorby Mail Configurations 
 <pre>gedit snorby/config/initializers/mail_config.rb</pre> 
 
-One thing we have to check and make sure there is only one version of the&nbsp;i18n gem installed. We will want to remove the 0.5.0 version. 
-<pre>sudo gem uninstall i18n
-
-Select gem to uninstall:
-1. i18n-0.4.2
-2. i18n-0.5.0
-3. All versions
-&gt; 2
-Successfully uninstalled i18n-0.5.0
-
-</pre> 
-One more file to edit and we should be done. We need to edit snorby/script/rails and change the first line to match your enviroment: eg.. 
-
-gedit script/rails 
-
-For my enviroment I replaced the first line&nbsp; 
-<pre>#!/usr/bin/env ruby</pre> 
-with 
-<pre>#!/usr/local/ruby/bin/ruby
-</pre> 
 Once all options have been configured we can now try and start it up. From the base Snorby dir run: 
-<pre>rails s
+<pre>rails server
 </pre> 
+
+-------- below is everything from the Ubuntu install docs (untested, will finish this weekend) ----------
+
 Make sure you start the Snorby Worker from the Administration page. Or if that fails to start the worker, we can start it by hand by a couple ways listed bellow. 
+
 <pre>
 ruby script/delayed_job start
 rails runner 'Snorby::Jobs::SensorCacheJob.new(false).perform; Snorby::Jobs::DailyCacheJob.new(false).perform'
