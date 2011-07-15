@@ -18,6 +18,9 @@ Install Gem Dependencies (we already installed bundler earlier)
 <pre>sudo yum install libxml2-devel libxslt-devel ImageMagick-devel</pre>
 <pre>bundle install</pre> 
 
+
+-------- below is everything from the Ubuntu install docs (untested, will finish this weekend) ----------
+
 Run The Snorby Setup 
 <pre>rake snorby:setup</pre> 
 Note If you get the following error: No such file or directory - /root/snorby/tmp/snorby_packaged_uncompressed.js Create the following directories in the Snorby root dir: log/ &amp; tmp/ 
