@@ -6,6 +6,8 @@ Welcome to the snorby wiki! *Bare with us, this wiki is a work in progress.*
 
 [[Install help and notes|Installation Help]]
 
+[[Install on Fedora 15|Install Instructions for Fedora 15]]
+
 [[Change Snort Barnyard interface on Insta Snorby 0.5 |Change Snort Barnyard interface on Insta Snorby 0.5]]
 
 ###Helpful links
