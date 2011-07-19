@@ -15,5 +15,5 @@ The Snorby project uses Google Groups for its mailing list. Visit http://groups.
 
 Please provide as much output data, the version of Snorby you're using, your Ruby and your Ruby on Rails versions.
 
-<pre>ruby -v</pre>
-<pre>rails -v</pre>
+<pre>ruby -v
+rails -v</pre>
