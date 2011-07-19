@@ -13,7 +13,7 @@ Please be patient, as many of us have jobs or are doing other things. Ask your q
 
 The Snorby project uses Google Groups for its mailing list. Visit http://groups.google.com/group/snorby and hit New Post.
 
-Please provide as much output data, the version of Snorby you're using, your Ruby and your Ruby on Rails versions.
+Please provide as much output data, the version of Snorby you're using, your Ruby and your Ruby on Rails versions. This can be done by issuing the following commands at the command prompt:
 
 <pre>ruby -v
 rails -v</pre>
