@@ -3,9 +3,9 @@ You can open the rails console at anytime and interact with the Snorby environme
 
 Open the rails console by typing in the Snorby root directory: <pre>rails console</pre>
 
-You should never really need to run the below commands. They are all available within the Snorby interface but documented here just in case.
-
 ## Snorby Worker
+
+You should never really need to run the below commands. They are all available within the Snorby interface but documented here just in case.
 
 <pre>Snorby::Worker.stop      # Stop The Snorby Worker
 Snorby::Worker.start     # Start The Snorby Worker
