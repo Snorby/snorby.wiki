@@ -1,6 +1,7 @@
 Table of Contents:
 
 [[Why Snorby? And other questions answered|Why Snorby]]<br>
+[[Pre-Installation Design (e.g.: Sizing Deployments)|Pre-Installation Design]]<br>
 [[Installing Snort|Installing Snort]]<br>
 [[Installing Snorby|Ubuntu 1.9.2 without RVM by Eric Peters]]<br>
 [[Enabling Full Packet Capture (OpenFPC)|Enabling Full Packet Capture]]<br>
