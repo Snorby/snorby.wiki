@@ -2,6 +2,10 @@ Snorby is a new and modern Snort IDS front-end. The basic fundamental concepts b
 
 Welcome to the snorby wiki! *Bare with us, this wiki is a work in progress.*
 
+[[Snorby Book (in progress)|Snorby Book]]
+
+Install Instructions:
+
 [[Install instructions for Ubuntu|Ubuntu 1.9.2 without RVM by Eric Peters]]
 
 [[Install help and notes|Installation Help]]
