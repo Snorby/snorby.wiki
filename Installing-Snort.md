@@ -1,10 +1,10 @@
 ## Quick Note on OS
 
-For the installation of Snort, we are going to use Ubuntu 10.04, 32 bit. I don't personally use Ubuntu often, but anyone reading this tutorial is more likely to use Ubuntu for their Linux variant and I want people to be comfortable with their OS. This is important for troubleshooting issues and for ensuring their deployments stay secure. How many Windows Server Admins out there deploy a Linux box for one specific purpose and never keep up-to-date with patches? I've seen too many...
+For the installation of Snort, we are going to use Ubuntu 10.04, 32 bit. I don't personally use Ubuntu often, but anyone reading this tutorial is more likely to use Ubuntu for their Linux variant and I want people to be comfortable with their OS. This is important for troubleshooting issues and for ensuring their deployments stay secure. How many Windows Server Admins out there deploy a Linux box for one specific purpose and never keep up-to-date with patches? I've seen too many and I know a younger me was caught in this trap...
 
 ## Installation Methods
 
-There are two methods to install Snort on Ubuntu: with aptt or from source. The easiest method is through apt-get. Using apt, you will lose some functionality and you are at the mercy of the repository and package managers. If Snort releases a new version, you must wait until the package manager updates the package and puts it in the apt repository. The preferred method is compiling from source, but some users may feel uncomfortable with that method.
+There are two methods to install Snort on Ubuntu: with apt or from source. The easiest method is through apt-get. Using apt, you will lose some functionality and you are at the mercy of the repository and package managers. If Snort releases a new version, you must wait until the package manager updates the package and puts it in the apt repository. The preferred method is compiling from source, but some users may feel uncomfortable with that method.
 
 ## Installing with apt-get
 
@@ -42,6 +42,38 @@ If you see output containing "/usr/sbin/snort", you have Snort installed!! Conti
 
 
 ## Compiling from Source
+
+A good guide for Ubuntu installing is located on Snort's website [reference: http://www.snort.org/assets/158/011-snortinstallguide2905.pdf]. This guide follows along with their work.
+
+Download Snort from: http://www.snort.org/snort-downloads. It should come with the file extension ".tar.gz". We need to uncompress this and install it:
+
+<pre>
+tar -zxvf snort­2.9.0.5.tar.gz
+cd snort­-2.9.0.5/
+sudo ./configure ­­prefix=/usr/local/snort ­­enable­ipv6 ­­enable­gre \
+­­enable­mpls ­­enable­targetbased ­­enable­decoder­preprocessor­rules \
+­­enable­ppm ­­enable­perfprofiling ­­enable­zlib ­­enable­active­response \
+­­enable­normalizer ­­enable­reload ­­enable­react ­­enable­flexresp3
+sudo make
+sudo make install
+sudo mkdir /var/log/snort
+sudo mkdir /var/snort
+</pre>
+
+Now, to change permissions on your Snort directory:
+
+<pre>
+sudo groupadd snort
+sudo useradd ­g snort snort
+sudo chown snort:snort /var/log/snort
+</pre>
+
+It's now time to create the Snort database. Earlier, you had your choice of postgres or mysql. Get those credentials ready.
+
+## Logging Snort to a Mysql Database
+
+
+## Logging Snort to a Postgres Database
 
 
 [[Back to Snorby Book|Snorby Book]]
