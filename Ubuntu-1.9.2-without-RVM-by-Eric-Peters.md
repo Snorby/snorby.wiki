@@ -93,3 +93,5 @@ irb(main):003:0&gt;Snorby::Jobs::DailyCacheJob.new(false).perform
 </pre> 
 
 Note: If your sensor is not listed under sensors restart Snort and it should show up.
+
+[[Back to Snorby Book|Snorby Book]]
