@@ -3,6 +3,7 @@ Table of Contents:
 [[Why Snorby? And other questions answered|Why Snorby]]<br>
 [[Snort vs Suricata vs Sagan|Snort vs Suricata vs Sagan]]<br>
 [[Pre-Installation Design (e.g.: Sizing Deployments)|Pre-Installation Design]]<br>
+[[Picking a Database (Mysql vs Postgres)|Installing a Database]]<br>
 [[Installing Snort|Installing Snort]]<br>
 [[Installing Snorby|Ubuntu 1.9.2 without RVM by Eric Peters]]<br>
 [[Enabling Full Packet Capture (OpenFPC)|Enabling Full Packet Capture]]<br>
