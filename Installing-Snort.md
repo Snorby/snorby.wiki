@@ -1,5 +1,47 @@
+## Quick Note on OS
+
 For the installation of Snort, we are going to use Ubuntu 10.04, 32 bit. I don't personally use Ubuntu often, but anyone reading this tutorial is more likely to use Ubuntu for their Linux variant and I want people to be comfortable with their OS. This is important for troubleshooting issues and for ensuring their deployments stay secure. How many Windows Server Admins out there deploy a Linux box for one specific purpose and never keep up-to-date with patches? I've seen too many...
 
-On to installing Snort!
+## Installation Methods
+
+There are two methods to install Snort on Ubuntu: with aptt or from source. The easiest method is through apt-get. Using apt, you will lose some functionality and you are at the mercy of the repository and package managers. If Snort releases a new version, you must wait until the package manager updates the package and puts it in the apt repository. The preferred method is compiling from source, but some users may feel uncomfortable with that method.
+
+## Installing with apt-get
+
+To begin, you'll need root-level access. Issue the following command:
+
+<pre>sudo apt-get install snort</pre>
+
+You should see the following prompt:
+
+<pre>Reading package lists... Done
+Building dependency tree       
+Reading state information... Done
+The following extra packages will be installed:
+  libprelude2 oinkmaster snort-common snort-common-libraries snort-rules-default
+Suggested packages:
+  snort-doc
+The following NEW packages will be installed:
+  libprelude2 oinkmaster snort snort-common snort-common-libraries snort-rules-default
+0 upgraded, 6 newly installed, 0 to remove and 194 not upgraded.
+Need to get 1,740 kB of archives.
+After this operation, 10.4 MB of additional disk space will be used.
+Do you want to continue [Y/n]?</pre>
+
+Input "Y" and hit Enter. Grab some coffee or a smoke. Right now, it is downloading snort and it's dependencies.
+
+When you return, hopefully you see the screen "Configuring snort". It is now asking you for your home network IP address range. Typically this will be one or more of the following: 10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/26. If you do not know, it is probably safest to enter:
+
+<pre>10.0.0.0/8,172.16.0.0/12,192.168.0.0/26</pre>
+
+Hit your Enter key and Snort will finish installing. To verify Snort is running, enter the following at the command prompt:
+
+<pre>ps aux | grep snort | grep -v grep</pre>
+
+If you see output containing "/usr/sbin/snort", you have Snort installed!! Continue with [[Installing Snory|Installing Snorby]].
+
+
+## Compiling from Source
+
 
 [[Back to Snorby Book|Snorby Book]]
