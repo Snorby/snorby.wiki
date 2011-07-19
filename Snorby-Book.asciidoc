@@ -1,4 +1,4 @@
-# Table of Contents
+## Table of Contents
 
 ## Pre-Install Considerations
 [[Why Snorby? And other questions answered|Why Snorby]]<br>
