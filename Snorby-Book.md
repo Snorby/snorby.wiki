@@ -1,6 +1,6 @@
 Table of Contents:
 
-[[Installing Snort|Installing Snort]]
+[[Installing Snort|Installing Snort]]<br>
 [[Installing Snorby|Installing Snorby]]
 [[Adding/Removing Users|Adding/Removing Users]]
 [[Changing Passwords|Changing Passwords]]
