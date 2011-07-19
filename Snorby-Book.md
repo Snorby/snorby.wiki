@@ -7,7 +7,6 @@
 [[Picking a Database (Mysql vs Postgres)  (in progress)|Installing a Database]]<br>
 ## Installing
 [[Installing a Database Server  (in progress)|Installing a Database Server]]<br>
-[[Installing Postgres  (in progress)|Installing Postgres]]<br>
 [[Installing Snort  (in progress)|Installing Snort]]<br>
 [[Installing Snorby|Ubuntu 1.9.2 without RVM by Eric Peters]]<br>
 [[Installing Suricata  (in progress)|Installing Suricata]]<br>
