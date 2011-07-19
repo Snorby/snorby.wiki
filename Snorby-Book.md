@@ -1,4 +1,4 @@
-Table of Contents:
+## Table of Contents
 
 ### Pre-Install Considerations
 [[Why Snorby? And other questions answered|Why Snorby]]<br>
@@ -21,6 +21,6 @@ Table of Contents:
 [[Adding Sensors|Adding Sensors]]<br>
 [[Snort Rule Updates|Snort Rule Updates]]<br>
 [[Securing Snorby Install|Securing Snorby Install]]<br>
-## Troubleshooting
+### Troubleshooting
 [[Troubleshooting|Troubleshooting]]<br>
 [[Community Support (Contact Us)|Community Support]]<br>
