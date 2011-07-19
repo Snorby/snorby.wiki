@@ -1,7 +1,7 @@
 Table of Contents:
 
 [[Installing Snort|Installing Snort]]<br>
-[[Installing Snorby|Installing Snorby]]<br>
+[[Installing Snorby|Ubuntu 1.9.2 without RVM by Eric Peters]]<br>
 [[Adding/Removing Users|Adding/Removing Users]]<br>
 [[Changing Passwords|Changing Passwords]]<br>
 [[Email Settings|Email Settings]]<br>
