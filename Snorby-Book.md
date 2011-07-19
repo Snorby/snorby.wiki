@@ -1,6 +1,6 @@
 Table of Contents:
 
-[[Why Snorby? And other questions answered|Why Snorby]]
+[[Why Snorby? And other questions answered|Why Snorby]]<br>
 [[Installing Snort|Installing Snort]]<br>
 [[Installing Snorby|Ubuntu 1.9.2 without RVM by Eric Peters]]<br>
 [[Adding/Removing Users|Adding/Removing Users]]<br>
