@@ -24,4 +24,4 @@ Clear All Snorby Cache - You must pass true to this method call for confirmation
 If the Snorby worker is running this will start the cache jobs and set the run_at time for the current time.
 <pre>Snorby::Jobs.run_now!</pre>
 
-[[Back to Snorby Book|Snorby Book]]
+[[Back to Snorby E-Book|Snorby Book]]
