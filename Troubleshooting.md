@@ -11,14 +11,14 @@ Snorby::Worker.start     # Start The Snorby Worker
 Snorby::Worker.restart   # Restart The Snorby Worker
 Snorby Cache Jobs</pre>
 
-# This will manually run the sensor cache job - pass true or false for verbose output
+This will manually run the sensor cache job - pass true or false for verbose output
 <pre>Snorby::Jobs::SensorCacheJob.new(true).perform</pre>
 
-# This will manually run the daily cache job - once again passing true or false for verbose output
+This will manually run the daily cache job - once again passing true or false for verbose output
 <pre>Snorby::Jobs::DailyCacheJob.new(true).perform</pre>
 
-# Clear All Snorby Cache - You must pass true to this method call for confirmation.
+Clear All Snorby Cache - You must pass true to this method call for confirmation.
 <pre>Snorby::Jobs.clear_cache</pre>
 
-# If the Snorby worker is running this will start the cache jobs and set the run_at time for the current time.
+If the Snorby worker is running this will start the cache jobs and set the run_at time for the current time.
 <pre>Snorby::Jobs.run_now!</pre>
