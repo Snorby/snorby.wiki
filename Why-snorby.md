@@ -1,7 +1,7 @@
 Why Snorby?
 
-It's a beautiful front-end that is, most importantly, functional!
+It's a beautiful front-end that is, most importantly, functional! We're not trash talking here, but there's only two front-ends that have proven themselves to keep up with network forensics and be a leader in incident response.
 
 Why Full Packet Capture?
 
-See [[Full Packet Capture||FPC]]
+Snorby now supports OpenFPC, the capability to have a full transcript of the network traffic. This enables an analyst to be able to see the entire conversation surrounding an attack. With typical IDS solutions, you see only around 300 bytes of the traffic. That's hard to determine if compromise actually occurred, now isn't it?
