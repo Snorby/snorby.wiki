@@ -75,5 +75,9 @@ It's now time to create the Snort database. Earlier, you had your choice of post
 
 ## Logging Snort to a Postgres Database
 
+## Setting snort variables
+$HOME_NET
+$EXTERNAL_NET
+
 
 [[Back to Snorby Book|Snorby Book]]
