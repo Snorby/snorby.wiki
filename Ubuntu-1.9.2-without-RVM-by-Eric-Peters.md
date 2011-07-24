@@ -23,7 +23,7 @@ Now create a symbolic link for ruby and gem program
 <pre>sudo ln -s /usr/local/ruby/bin/ruby /usr/local/bin/ruby
 
 sudo ln -s /usr/local/ruby/bin/gem /usr/bin/gem</pre> 
-Ruby 1.9.2 is already includes Rubygems, so you do not have to install it. 
+Ruby 1.9.2 already includes Rubygems, so you do not have to install it. 
 
 Now install the required gem packages, including Rails 3.: 
 <pre>sudo gem install tzinfo builder memcache-client rack rack-test erubis mail text-format bundler thor i18n sqlite3-ruby
