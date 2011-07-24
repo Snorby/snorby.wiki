@@ -17,13 +17,15 @@ Add path to binary Ruby files.&nbsp;You need to add in the PATH variable that pa
 PATH="/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/ruby/bin"</pre> 
 Then run the source command for the file /etc/environment to apply changes. 
 <pre>source /etc/environment</pre> 
-Now check is Ruby installed properly:&nbsp;You should see something like this:''ruby 1.9.2p0 (2010-08-18 revision 29036) [x86_64-linux]&nbsp;'' 
-<pre>ruby -v</pre> 
+
 Now create a symbolic link for ruby and gem program 
 <pre>sudo ln -s /usr/local/ruby/bin/ruby /usr/local/bin/ruby
 
 sudo ln -s /usr/local/ruby/bin/gem /usr/bin/gem</pre> 
 Ruby 1.9.2 already includes Rubygems, so you do not have to install it. 
+
+Check that Ruby is installed properly:&nbsp;You should see something like this:''ruby 1.9.2p0 (2010-08-18 revision 29036) [x86_64-linux]&nbsp;'' 
+<pre>ruby -v</pre> 
 
 Now install the required gem packages, including Rails 3.: 
 <pre>sudo gem install tzinfo builder memcache-client rack rack-test erubis mail text-format bundler thor i18n sqlite3-ruby
