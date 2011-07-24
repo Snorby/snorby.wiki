@@ -42,6 +42,9 @@ Create a directory for the snorby files and change to that directory, then downl
 
 Noob Comment by Praxi: I made a directory called snorby, changed to that directory, then ran the git command (with a sudo of course), git downloaded it to my directory as a directory.  I ended up with /var/www/apps/snorby/snorby/
 
+Change into the snorby directory that you just cloned from git.
+<pre>cd snorby</pre>
+
 Install Gem Dependencies (we already installed bundler earlier) 
 <pre>bundle install
 </pre> 
