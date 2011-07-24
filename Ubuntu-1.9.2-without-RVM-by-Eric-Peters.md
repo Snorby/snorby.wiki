@@ -62,8 +62,12 @@ Note: If you get the warning "Jammit Warning: Asset compression disabled -- Java
 Note: If you get the error "uninitialized constant Rake::DSL" it appears to be something that was fixed in rake version 0.9.2. Installing the more current version of rake will fix that.
 <pre>sudo gem install rake --version 0.9.2</pre>
 
+Edit the Snorby Database Configuration File with the correct information.
+<pre>gedit config/database.yml</pre>
+
 Edit The Snorby Configuration File, this should be self&nbsp;explanatory. 
-<pre>gedit config/snorby_config.yml</pre> 
+<pre>gedit config/snorby_config.yml</pre>
+
 Edit The Snorby Mail Configurations 
 <pre>gedit config/initializers/mail_config.rb</pre> 
 One thing we have to check and make sure there is only one version of the&nbsp;i18n gem installed. We will want to remove the 0.5.0 version. 
