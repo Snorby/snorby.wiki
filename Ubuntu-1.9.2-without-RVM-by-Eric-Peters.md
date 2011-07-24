@@ -45,12 +45,43 @@ Noob Comment by Praxi: I made a directory called snorby, changed to that directo
 Change into the snorby directory that you just cloned from git.
 <pre>cd snorby</pre>
 
-Install Gem Dependencies (we already installed bundler earlier) 
+Install Gem dependencies (we already installed bundler earlier) 
 <pre>bundle install
+</pre>
+
+Edit the Snorby database configuration file with the correct information.
+<pre>gedit config/database.yml</pre>
+
+Edit the Snorby configuration file, this should be self&nbsp;explanatory. 
+<pre>gedit config/snorby_config.yml</pre>
+
+Edit the Snorby mail configuration file.
+<pre>gedit config/initializers/mail_config.rb</pre>
+
+Make sure there is only one version of the&nbsp;i18n gem installed. We will want to remove the 0.5.0 version. 
+<pre>sudo gem uninstall i18n
+
+Select gem to uninstall:
+1. i18n-0.4.2
+2. i18n-0.5.0
+3. All versions
+&gt; 2
+Successfully uninstalled i18n-0.5.0
+
+</pre> 
+Edit snorby/script/rails and change the first line to match your enviroment: eg.. 
+
+gedit script/rails 
+
+For my enviroment I replaced the first line&nbsp; 
+<pre>#!/usr/bin/env ruby</pre> 
+with 
+<pre>#!/usr/local/ruby/bin/ruby
 </pre> 
 
 Run The Snorby Setup 
-<pre>rake snorby:setup</pre> 
+<pre>rake snorby:setup</pre>
+
 Note If you get the following error: No such file or directory - /root/snorby/tmp/snorby_packaged_uncompressed.js Create the following directories in the Snorby root dir: log/ &amp; tmp/ 
 <pre>mkdir log
 
@@ -62,34 +93,6 @@ Note: If you get the warning "Jammit Warning: Asset compression disabled -- Java
 Note: If you get the error "uninitialized constant Rake::DSL" it appears to be something that was fixed in rake version 0.9.2. Installing the more current version of rake will fix that.
 <pre>sudo gem install rake --version 0.9.2</pre>
 
-Edit the Snorby Database Configuration File with the correct information.
-<pre>gedit config/database.yml</pre>
-
-Edit The Snorby Configuration File, this should be self&nbsp;explanatory. 
-<pre>gedit config/snorby_config.yml</pre>
-
-Edit The Snorby Mail Configurations 
-<pre>gedit config/initializers/mail_config.rb</pre> 
-One thing we have to check and make sure there is only one version of the&nbsp;i18n gem installed. We will want to remove the 0.5.0 version. 
-<pre>sudo gem uninstall i18n
-
-Select gem to uninstall:
-1. i18n-0.4.2
-2. i18n-0.5.0
-3. All versions
-&gt; 2
-Successfully uninstalled i18n-0.5.0
-
-</pre> 
-One more file to edit and we should be done. We need to edit snorby/script/rails and change the first line to match your enviroment: eg.. 
-
-gedit script/rails 
-
-For my enviroment I replaced the first line&nbsp; 
-<pre>#!/usr/bin/env ruby</pre> 
-with 
-<pre>#!/usr/local/ruby/bin/ruby
-</pre> 
 Once all options have been configured we can now try and start it up. From the base Snorby dir run: 
 <pre>rails s
 </pre> 
