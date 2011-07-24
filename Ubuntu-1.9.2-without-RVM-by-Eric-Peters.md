@@ -55,6 +55,10 @@ Note If you get the following error: No such file or directory - /root/snorby/tm
 <pre>mkdir log
 
 mkdir tmp</pre> 
+
+If you get the error "uninitialized constant Rake::DSL" it appears to be something that was fixed in rake version 0.9.2. Installing the more current version of rake will fix that.
+<pre>sudo gem install rake --version 0.9.2</pre>
+
 Edit The Snorby Configuration File, this should be self&nbsp;explanatory. 
 <pre>gedit snorby/config/snorby_config.yml</pre> 
 Edit The Snorby Mail Configurations 
