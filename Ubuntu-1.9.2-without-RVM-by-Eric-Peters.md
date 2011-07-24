@@ -54,7 +54,10 @@ Run The Snorby Setup
 Note If you get the following error: No such file or directory - /root/snorby/tmp/snorby_packaged_uncompressed.js Create the following directories in the Snorby root dir: log/ &amp; tmp/ 
 <pre>mkdir log
 
-mkdir tmp</pre> 
+mkdir tmp</pre>
+
+Note: If you get the warning "Jammit Warning: Asset compression disabled -- Java unavailable" you probably don't have a JRE installed. An easy fix is to install one.
+<pre>sudo apt-get install default-jre-headless</pre>
 
 Note: If you get the error "uninitialized constant Rake::DSL" it appears to be something that was fixed in rake version 0.9.2. Installing the more current version of rake will fix that.
 <pre>sudo gem install rake --version 0.9.2</pre>
