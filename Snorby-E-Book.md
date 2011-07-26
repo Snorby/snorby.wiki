@@ -21,6 +21,8 @@
 [[Adding Sensors  (in progress)|Adding Sensors]]<br>
 [[Snort Rule Updates  (in progress)|Snort Rule Updates]]<br>
 [[Securing Snorby Install  (in progress)|Securing Snorby Install]]<br>
+## Additional Material
+[[Migrating from BASE  (in progress)|Migrating from BASE]]<br>
 ## Troubleshooting
 [[Troubleshooting|Troubleshooting]]<br>
 [[Community Support (Contact Us)|Community Support]]<br>
