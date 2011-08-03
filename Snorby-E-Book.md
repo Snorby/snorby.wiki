@@ -5,8 +5,8 @@
 [[Snort vs Suricata vs Sagan|Snort vs Suricata vs Sagan]]<br>
 [[Pre-Installation Design (e.g.: Sizing Deployments)  (in progress)|Pre-Installation Design]]<br>
 [[Picking a Database (Mysql vs Postgres)  (in progress)|Installing a Database]]<br>
-## Installing the Front-End
-[[Installing Snorby|Ubuntu 1.9.2 without RVM by Eric Peters]]<br>
+## Installing Snorby
+[[Installation|Ubuntu 1.9.2 without RVM by Eric Peters]]<br>
 [[Enabling Full Packet Capture (OpenFPC)  (in progress)|Enabling Full Packet Capture]]<br>
 ## Installing an IDS
 [[Installing a Database Server  (in progress)|Installing a Database Server]]<br>
