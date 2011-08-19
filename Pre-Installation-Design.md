@@ -23,6 +23,30 @@ While there's not a whole lot of discussion on how fast the CPU should be, CPU's
 
 Further reading: http://ossectools.blogspot.com/2011/04/network-intrusion-detection-systems.html
 
-Some things to touch on: picking a rule set, picking your hardware, picking your OS, multiple sensors and one snorby instance
+#### RAM
+
+Memory is affected by many different contributing factors. The size of the ruleset being ran, if the rules contain regular expressions, network utilization, traffic, and the operating system! If possible start with about 2GB of RAM and see if there's a bottleneck.
+
+#### Disk Space
+
+This largely depends on if you enable OpenFPC (Full Packet Capture). Without it, disk space requirements are at a minimum. But I highly recommend you enable OpenFPC. If you're a systems administrator reading this, you'll make any real security analyst much happier.
+
+#### Disk I/O
+
+Using barnyard2 and unified2, disk I/O doesn't seem to be much of an issue.
+
+### Picking a ruleset
+
+Emerging Threats
+Emerging Threats Pro
+VRT
+
+### Multiple sensors, centralizing logging and Snorby
+
+This is the way to go.
+
+### Contribs
+
+Mike Lococo wrote a good sizing guide, mostly notes from his past experience: http://mikelococo.com/2011/08/snort-capacity-planning/
 
 [[Back to Snorby E-Book|Snorby Book]]
