@@ -49,4 +49,6 @@ This is the way to go.
 
 Mike Lococo wrote a good sizing guide, mostly notes from his past experience: http://mikelococo.com/2011/08/snort-capacity-planning/
 
+On Snort's website, look at "Snort Deployment Guides": http://www.snort.org/docs
+
 [[Back to Snorby E-Book|Snorby Book]]
