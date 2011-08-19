@@ -13,4 +13,4 @@ Homepage: http://sagan.softwink.com/
 
 Sagan is a Host Instruction Detection System (HIDS), designed to be deployed on servers and workstations. It should not be considered comparable to Snort or Suricata, as it's visibility into an attack is from the host level compared to the network level. Above most HIDS, Sagan has the ability to correlate with Snort events, making it similar to a Security Information and Log Management (SIEM) system. For those familiar with Snort and Suricata rule writing, they will find it easy to write rules for Sagan. At this time, Sagan is for Linux only and does not support Windows.
 
-[[Back to Snorby E-Book|Snorby Book]]
+[[Back to Snorby E-Book|E-Snorby Book]]
