@@ -51,4 +51,4 @@ Mike Lococo wrote a good sizing guide, mostly notes from his past experience: ht
 
 On Snort's website, look at "Snort Deployment Guides": http://www.snort.org/docs
 
-[[Back to Snorby E-Book|Snorby Book]]
+[[Back to Snorby E-Book|Snorby E-Book]]
