@@ -80,4 +80,8 @@ $HOME_NET
 $EXTERNAL_NET
 
 
+# Other Operating Systems
+
+Check out Snort's website for other operating systems: http://www.snort.org/docs . Do realize that these guides are not written with the intent of installing Snorby as the front-end. Those documents are still stuck in the days of BASE, so ignore that part if you want Snorby.
+
 [[Back to Snorby Book|Snorby Book]]
