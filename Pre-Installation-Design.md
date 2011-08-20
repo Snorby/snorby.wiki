@@ -38,12 +38,15 @@ Using barnyard2 and unified2, disk I/O doesn't seem to be much of an issue.
 ### Picking a ruleset
 
 Emerging Threats (http://www.emergingthreats.com/) - great for knowing a system is compromised. It's free, and anyone can contribute. Supports Suricata and Snort.
-Emerging Threats Pro (http://www.emergingthreatspro.com/) - paid subscription, adds more signatures developed by 
-VRT
+Emerging Threats Pro (http://www.emergingthreatspro.com/) - paid subscription, adds more signatures developed by the company's security researchers
+VRT (http://www.snort.org/vrt) - They have a personal and business subscription, both require purchasing the ruleset. The personal ruleset is very cheap. VRT mostly tries to detect shellcode and attacks while they're happening.
 
 ### Multiple sensors, centralizing logging and Snorby
 
-This is the way to go.
+This is the way to go. You will have multiple servers, that means two or more. You will have one or more servers dedicated towards your IDS engine, one for Snorby and for your database. Depending upon the number of IDS engines you plan to deploy, it may be best to even separate out the database server and the Snorby server. You'll find that by separating those out, resource utilization on the servers will not be as demanding and you can save money on not having to purchase heavy-duty servers.
+
+(I would like a diagram here illustrating it)
+
 
 ### Contribs
 
