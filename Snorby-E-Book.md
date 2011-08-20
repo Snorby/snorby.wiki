@@ -3,7 +3,7 @@
 ## Pre-Install Considerations
 [[Why Snorby? And other questions answered|Why Snorby]]<br>
 [[Snort vs Suricata vs Sagan|Snort vs Suricata vs Sagan]]<br>
-[[Pre-Installation Design (e.g.: Sizing Deployments)  (in progress)|Pre-Installation Design]]<br>
+[[Pre-Installation Design (e.g.: Sizing Deployments)|Pre-Installation Design]]<br>
 [[Picking a Database (Mysql vs Postgres)  (in progress)|Installing a Database]]<br>
 ## Installing Snorby
 [[Installation|Ubuntu 1.9.2 without RVM by Eric Peters]]<br>
