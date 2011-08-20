@@ -37,8 +37,8 @@ Using barnyard2 and unified2, disk I/O doesn't seem to be much of an issue.
 
 ### Picking a ruleset
 
-Emerging Threats
-Emerging Threats Pro
+Emerging Threats (http://www.emergingthreats.com/) - great for knowing a system is compromised. It's free, and anyone can contribute. Supports Suricata and Snort.
+Emerging Threats Pro (http://www.emergingthreatspro.com/) - paid subscription, adds more signatures developed by 
 VRT
 
 ### Multiple sensors, centralizing logging and Snorby
