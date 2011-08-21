@@ -1,4 +1,6 @@
-## Mysql vs Postgres
+## Overview
+
+These steps are for Ubuntu, should work on all Debian variants using aptitude. This can either be on the same server you installed Snort, on a separate server with Snorby, or preferably on it's own server. This was discussed in .
 
 ## Installing Mysql
 
