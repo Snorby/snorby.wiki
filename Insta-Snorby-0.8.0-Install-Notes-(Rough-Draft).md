@@ -1,4 +1,4 @@
-## Insta-Snorby 0.8.0 Install Notes (Very Rough Draft):  
+## Insta-Snorby 0.8.0 Install Notes:  
 1.	Put LAN connection on eth0 (management interface).  NOTE: More than one NIC may result in no NICs being initialized due to an Ubuntu 10.04 LTS bug.  
 2.	Install Insta-Snorby by following the Insta-Snorby Configuration Console  
    a.	Set eth0 as the Snort monitoring port  
