@@ -7,8 +7,8 @@
 3.	SSH to the server and configure the following:  
    a.	NTP – Edit /etc/ntp.conf (add your own ntp server)  
    b.	Apache Ports – Edit /etc/apache2/ports.conf to disable listening on port 80 (if desired)  
-     * Comment out (add “#”) at the start of both lines referencing port 80  
-     * Restart command is “/etc/init.d/apache2 restart” or wait until reboot  
+     - Comment out (add “#”) at the start of both lines referencing port 80  
+     - Restart command is “/etc/init.d/apache2 restart” or wait until reboot  
    c.	Change Snort monitoring port to eth1 (SPAN interface)  
      i.	Change interface to eth1 in /usr/lib/inithooks/everyboot.d/88snortstart  
      ii.	Change interface to eth1 in /etc/snort/barnyard2.conf  
