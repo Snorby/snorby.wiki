@@ -2,8 +2,8 @@
 1.	Put LAN connection on eth0 (management interface).  NOTE: More than one NIC may result in no NICs being initialized due to an Ubuntu 10.04 LTS bug.  
 2.	Install Insta-Snorby by following the Insta-Snorby Configuration Console  
    a.	Set eth0 as the Snort monitoring port  
-   b.	Choose to enter your Oinkcode  
-   c.	Choose to install the security updates  
+   b.	Enter your Oinkcode  
+   c.	Install the security updates  
 3.	SSH to the server and configure the following:  
    a.	NTP – Edit /etc/ntp.conf (add your own ntp server)  
    b.	Apache Ports – Edit /etc/apache2/ports.conf to disable listening on port 80 (if desired)  
