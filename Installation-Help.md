@@ -1,6 +1,4 @@
-
-# Insta-Snorby 0.8.0 Install Notes (Rough Draft)  
-Install Steps:  
+# Insta-Snorby 0.8.0 Install Notes (Rough Draft):  
 1.	Put LAN connection on eth0 (management interface).  NOTE: More than one NIC may result in no NICs being initialized due to an Ubuntu 10.04 LTS bug.  
 2.	Install Insta-Snorby by following the Insta-Snorby Configuration Console  
    a.	Set eth0 as the Snort monitoring port  
@@ -33,14 +31,15 @@ h.	Logout of SSH
 4.	Connect SPAN cable to eth1 interface  
 5.	Configure network interfaces to static IPs.  NOTE: I’ve experienced some odd DNS behavior and have had to reboot or restart the network interfaces twice before I was able to reach it.  There may be an Ubuntu bug associated with this behavior.  
 6.	Reboot the server using the Insta-Snorby configuration console  
-**Manually Clear/Update Dashboard:**
-go to the main snorby directory (in my case it is /var/www/snorby)
-then execute this command: sudo rails c
-and then use this commands:
-Snorby::Jobs.clear_cache(true)
-Snorby::Jobs.run_now!
-**Run Pulledpork Manually:**
-/root/pulledpork-0.6.1/pulledpork.pl -c /root/pulledpork-0.6.1/etc/pulledpork.conf -H -v >> /var/log/pulledpork 2>&1
+**Manually Clear/Update Dashboard:**  
+go to the main snorby directory (in my case it is /var/www/snorby)  
+then execute this command: sudo rails c  
+and then use this commands:  
+Snorby::Jobs.clear_cache(true)  
+Snorby::Jobs.run_now!  
+
+**Run Pulledpork Manually:**  
+/root/pulledpork-0.6.1/pulledpork.pl -c /root/pulledpork-0.6.1/etc/pulledpork.conf -H -v >> /var/log/pulledpork 2>&1  
 
 ***
 
