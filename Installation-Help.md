@@ -17,14 +17,14 @@
      v.	Restart barnyard: /usr/local/bin/barnyard2 -c /etc/snort/barnyard2.conf -G /etc/snort/gen-msg.map -S /etc/sid-msg.map -d /var/log/snort -f snort.u2 -w /var/log/snort/barnyard2.waldo -D  
    d.	Snort Config – Edit /etc/snort/snort.conf  
      iii.	Define “$HOME_NET” and “$EXTERNAL_NET” variables  
-     iv.	Consider and edit all other lines with caution.  Reference: https://www.snort.org/docs  
+     iv.	Consider and edit all other lines with caution.  https://www.snort.org/docs  
      v.	Consider configuring a BPF file to dump undesired traffic  
    e.	Pulledpork 0.6.1 Fix – This version of pulledpork contains an incorrect version reference to 0.5.0  
      vi.	/usr/lib/inithooks/bin/pulledpork.py  
      vii.	/usr/lib/inithooks/bin/oinkcode.py  
      viii.	/root/crontmp  
      ix.	/usr/lib/inithooks/bin/interface_select.py  
-   f.	Openfpc - /usr/lib/inithooks/bin/interface_select.py contains a reference to version 0.4-267, which should be 0.6-314.  Reference: http://www.openfpc.org/home  
+   f.	Openfpc - /usr/lib/inithooks/bin/interface_select.py contains a reference to version 0.4-267, which should be 0.6-314.  http://www.openfpc.org/home  
 i.	Change interface to eth1 in /etc/openfpc/openfpc-default.conf  
    g.	Add desired linux user accounts  
    h.	Logout of SSH  
