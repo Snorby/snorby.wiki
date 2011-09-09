@@ -1,3 +1,4 @@
+
 # Insta-Snorby 0.8.0 Install Notes (Rough Draft)  
 Install Steps:  
 1.	Put LAN connection on eth0 (management interface).  NOTE: More than one NIC may result in no NICs being initialized due to an Ubuntu 10.04 LTS bug.  
@@ -40,6 +41,8 @@ Snorby::Jobs.clear_cache(true)
 Snorby::Jobs.run_now!
 **Run Pulledpork Manually:**
 /root/pulledpork-0.6.1/pulledpork.pl -c /root/pulledpork-0.6.1/etc/pulledpork.conf -H -v >> /var/log/pulledpork 2>&1
+
+***
 
 Snorby 2.0.0 Dependence Help. A few suggestions & tips incase you have installation issues.
 
