@@ -1,23 +1,23 @@
-Insta-Snorby 0.8.0 Install Notes (Rough Draft)
+# Insta-Snorby 0.8.0 Install Notes (Rough Draft)
 Install Steps:  
 1.	Put LAN connection on eth0 (management interface).  NOTE: More than one NIC may result in no NICs being initialized due to an Ubuntu 10.04 LTS bug.  
 2.	Install Insta-Snorby by following the Insta-Snorby Configuration Console  
    a.	Set eth0 as the Snort monitoring port  
    b.	Choose to enter your Oinkcode  
    c.	Choose to install the security updates  
-3.	SSH to the server and configure the following:
-a.	NTP – Edit /etc/ntp.conf (add ntp.hs.uab.edu or 10.20.60.11)
-b.	Apache Ports – Edit /etc/apache2/ports.conf to disable listening on port 80 (if desired)
-i.	Comment out (add “#”) at the start of both lines referencing port 80
-ii.	Restart command is “/etc/init.d/apache2 restart” or wait until reboot
-c.	Change Snort monitoring port to eth1 (SPAN interface)
-i.	Change interface to eth1 in /usr/lib/inithooks/everyboot.d/88snortstart
-ii.	Change interface to eth1 in /etc/snort/barnyard2.conf 
-iii.	Identify and kill snort and barnyard processes ps aux | grep snort
+3.	SSH to the server and configure the following:  
+a.	NTP – Edit /etc/ntp.conf (add ntp.hs.uab.edu or 10.20.60.11)  
+b.	Apache Ports – Edit /etc/apache2/ports.conf to disable listening on port 80 (if desired)  
+i.	Comment out (add “#”) at the start of both lines referencing port 80  
+ii.	Restart command is “/etc/init.d/apache2 restart” or wait until reboot  
+c.	Change Snort monitoring port to eth1 (SPAN interface)  
+i.	Change interface to eth1 in /usr/lib/inithooks/everyboot.d/88snortstart  
+ii.	Change interface to eth1 in /etc/snort/barnyard2.conf  
+iii.	Identify and kill snort and barnyard processes ps aux | grep snort  
 iv.	Restart snort: /usr/local/bin/snort -g snort -u snort -c /etc/snort/snort.conf -i eth1 -D
-v.	Restart barnyard: /usr/local/bin/barnyard2 -c /etc/snort/barnyard2.conf -G /etc/snort/gen-msg.map -S /etc/sid-msg.map -d /var/log/snort -f snort.u2 -w /var/log/snort/barnyard2.waldo -D
-d.	Snort Config – Edit /etc/snort/snort.conf 
-iii.	Define “$HOME_NET” and “$EXTERNAL_NET” variables
+v.	Restart barnyard: /usr/local/bin/barnyard2 -c /etc/snort/barnyard2.conf -G /etc/snort/gen-msg.map -S /etc/sid-msg.map -d /var/log/snort -f snort.u2 -w /var/log/snort/barnyard2.waldo -D  
+d.	Snort Config – Edit /etc/snort/snort.conf  
+iii.	Define “$HOME_NET” and “$EXTERNAL_NET” variables  
 iv.	Consider and edit all other lines with caution.  Reference: https://www.snort.org/docs 
 v.	Consider configuring a BPF file to dump undesired traffic
 e.	Pulledpork 0.6.1 Fix – This version of pulledpork contains an incorrect version reference to 0.5.0
