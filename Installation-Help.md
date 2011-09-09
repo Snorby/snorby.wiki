@@ -42,7 +42,6 @@ Snorby::Jobs.run_now!
 **Run Pulledpork Manually:**  
 /root/pulledpork-0.6.1/pulledpork.pl -c /root/pulledpork-0.6.1/etc/pulledpork.conf -H -v >> /var/log/pulledpork 2>&1  
 
-***
 # Nokogiri
 * libxml
 * libxslt
