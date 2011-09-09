@@ -43,9 +43,6 @@ Snorby::Jobs.run_now!
 /root/pulledpork-0.6.1/pulledpork.pl -c /root/pulledpork-0.6.1/etc/pulledpork.conf -H -v >> /var/log/pulledpork 2>&1  
 
 ***
-
-Snorby 2.0.0 Dependence Help. A few suggestions & tips incase you have installation issues.
-
 # Nokogiri
 * libxml
 * libxslt
