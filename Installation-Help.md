@@ -5,7 +5,7 @@
    b.	Choose to enter your Oinkcode  
    c.	Choose to install the security updates  
 3.	SSH to the server and configure the following:  
-a.	NTP – Edit /etc/ntp.conf (add ntp.hs.uab.edu or 10.20.60.11)  
+a.	NTP – Edit /etc/ntp.conf (add your own ntp server)  
 b.	Apache Ports – Edit /etc/apache2/ports.conf to disable listening on port 80 (if desired)  
 i.	Comment out (add “#”) at the start of both lines referencing port 80  
 ii.	Restart command is “/etc/init.d/apache2 restart” or wait until reboot  
