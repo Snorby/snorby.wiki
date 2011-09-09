@@ -35,7 +35,7 @@ i.	Change interface to eth1 in /etc/openfpc/openfpc-default.conf
 **Manually Clear/Update Dashboard:**  
 go to the main snorby directory (in my case it is /var/www/snorby)  
 then execute this command: sudo rails c  
-and then use this commands:  
+follwed by these commands:  
 Snorby::Jobs.clear_cache(true)  
 Snorby::Jobs.run_now!  
 
