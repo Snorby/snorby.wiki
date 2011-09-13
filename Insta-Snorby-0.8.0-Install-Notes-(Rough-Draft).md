@@ -1,7 +1,7 @@
-## Insta-Snorby 0.8.0 Install Notes (Two NICs):  
-1.	Put LAN connection on eth0 (management interface).  NOTE: More than one NIC may result in no NICs being initialized due to an Ubuntu 10.04 LTS bug.  
+## Insta-Snorby 0.8.0 Install Notes:  
+1.	Put LAN connection on eth0 (management interface).  NOTE: Connecting more than one NIC may result in no NICs being initialized due to an Ubuntu 10.04 LTS bug.  
 2.	Install Insta-Snorby by following the Insta-Snorby Configuration Console  
-   a.	Set eth0 as the Snort monitoring port  
+   a.	Initially set eth0 as the Snort monitoring port  
    b.	Enter your Oinkcode  
    c.	Install the security updates  
 3.	SSH to the server and configure the following:  
@@ -13,13 +13,13 @@
      i.	Change interface to eth1 in /usr/lib/inithooks/everyboot.d/88snortstart  
      ii.	Change interface to eth1 in /etc/snort/barnyard2.conf  
      iii.	Identify and kill snort and barnyard processes using "ps aux | grep snort"  
-     iv.	Restart snort: /usr/local/bin/snort -g snort -u snort -c /etc/snort/snort.conf -i eth1 -D
-     v.	Restart barnyard: /usr/local/bin/barnyard2 -c /etc/snort/barnyard2.conf -G /etc/snort/gen-msg.map -S /etc/sid-msg.map -d /var/log/snort -f snort.u2 -w /var/log/snort/barnyard2.waldo -D  
+     iv.	Restart snort: "/usr/local/bin/snort -g snort -u snort -c /etc/snort/snort.conf -i eth1 -D
+     v.	Restart barnyard: /usr/local/bin/barnyard2 -c /etc/snort/barnyard2.conf -G /etc/snort/gen-msg.map -S /etc/sid-msg.map -d /var/log/snort -f snort.u2 -w /var/log/snort/barnyard2.waldo -D"  
    d.	Snort Config – Edit /etc/snort/snort.conf  
      iii.	Define “$HOME_NET” and “$EXTERNAL_NET” variables  
      iv.	Consider and edit all other lines with caution.  https://www.snort.org/docs  
      v.	Consider configuring a BPF file to dump undesired traffic  
-   e.	Pulledpork 0.6.1 Fix (Still Testing) – This version of pulledpork contains an incorrect version reference to 0.5.0  
+   e.	Pulledpork 0.6.1 Fix (Still Testing) – This version of pulledpork contains an incorrect version reference to 0.5.0 in the following files: 
      vi.	/usr/lib/inithooks/bin/pulledpork.py  
      vii.	/usr/lib/inithooks/bin/oinkcode.py  
      viii.	/root/crontmp  
