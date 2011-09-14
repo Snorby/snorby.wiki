@@ -19,7 +19,7 @@
      iii.	Define “$HOME_NET” and “$EXTERNAL_NET” variables  
      iv.	Consider and edit all other lines with caution.  https://www.snort.org/docs  
      v.	Consider configuring a BPF file to dump undesired traffic  
-   e.	Pulledpork 0.6.1 Fix (Still Testing) – This version of pulledpork contains an incorrect version reference to 0.5.0 in the following files: 
+   e.	Pulledpork 0.6.1 Fix (Still Testing) – This version of pulledpork contains an incorrect version reference to 0.5.0 in the following files:  
      vi.	/usr/lib/inithooks/bin/pulledpork.py  
      vii.	/usr/lib/inithooks/bin/oinkcode.py  
      viii.	/usr/lib/inithooks/bin/interface_select.py  
