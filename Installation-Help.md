@@ -79,9 +79,10 @@ cd snorby (dir that was created in the doc root)
 edit config/database.yml for db user account
 
 back in document root snorby dir:
+<pre>
         bundle install
         rake snorby:setup
-
+</pre>
 disable selinux: 
         echo 0 >/selinux/enforce
 (Be sure to re-enable after everything is working)
