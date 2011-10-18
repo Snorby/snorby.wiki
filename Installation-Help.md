@@ -106,3 +106,5 @@ Add to rc.local:
 
                 cd /var/www/snorby && /usr/local/bin/ruby script/delayed_job start
                 cd /var/www/snorby && /usr/local/bin/rails runner 'Snorby::Jobs::SensorCacheJob.new(false).perform; Snorby::Jobs::DailyCacheJob.new(false).perform'
+
+I had a problem with the Ruby version with CentOS so I had to download the source and install various packages.  After installing though I found that it is important to immediately update I believe it was GEMs then you could continue otherwise nothing seemed to work.
