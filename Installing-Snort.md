@@ -10,6 +10,10 @@ Check out Snort's website for other operating systems: http://www.snort.org/docs
 
 There are two methods to install Snort on Ubuntu: with apt or from source. The easiest method is through apt-get. Using apt, you will lose some functionality and you are at the mercy of the repository and package managers. If Snort releases a new version, you must wait until the package manager updates the package and puts it in the apt repository. The preferred method is compiling from source, but some users may feel uncomfortable with that method.
 
+## Important note on Database Schema
+
+DO NOT run any script that creates a database schema for snort other than `rake snorby:setup`. The rake command creates the database schema for you. Snorby creates the fields required by Snort; however, Snorby creates additional fields that are needed.
+
 ## Installing with apt-get
 
 To begin, you'll need root-level access. Issue the following command:
