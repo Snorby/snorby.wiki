@@ -85,7 +85,11 @@ output database: alert, mysql, user=root password=password dbname=snorby host=lo
 
 Modify it for your needs. If Snorby isn't located on this sensor, change the host to the IP of the server that Snorby is installed.
 
-## Logging Snort to a Postgres Database
+## Configuring Sort
+
+If you're running Ubuntu, you can run `sudo dpkg-reconfigure snort` and skip the below, as this command will take you through the steps.
+
+### Logging Snort to a Postgres Database
 
 Edit /etc/snort/snort.conf, and add the following line:
 
@@ -93,11 +97,11 @@ output database: alert, postgresql, user=snort dbname=snort
 
 Modify it for your needs. If Snorby isn't located on this sensor, change the host to the IP of the server that Snorby is installed.
 
-## Clean up
+### Clean up
 
 We will be creating the database for Snort and Snorby soon. Check for the existence of the file /etc/snort/db-pending-config and if it exists, delete it.
 
-## Setting snort variables
+### Setting snort variables
 
 This is declared in /etc/snort/snort.conf.
 
