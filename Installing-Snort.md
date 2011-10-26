@@ -76,7 +76,6 @@ sudo useradd ­g snort snort
 sudo chown snort:snort /var/log/snort
 </pre>
 
-It's now time to create the Snort database. Earlier, you had your choice of postgres or mysql. Get those credentials ready.
 
 ## Logging Snort to a Mysql Database
 
