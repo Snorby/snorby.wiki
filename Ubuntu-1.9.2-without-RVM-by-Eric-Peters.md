@@ -117,6 +117,8 @@ Once all options have been configured we can now try and start it up. From the b
 <pre>rails s
 </pre> 
 
+You should now be able to log in. The default username is "snorby@snorby.org" and the default password is "snorby".
+
 Make sure you start the Snorby Worker from the Administration page. Or if that fails to start the worker, we can start it by hand by a couple ways listed bellow. 
 <pre>
 ruby script/delayed_job start
