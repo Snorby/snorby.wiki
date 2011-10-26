@@ -7,7 +7,13 @@ Use apt to download libpcre (required by Sagan) and dumbnet (required for unifie
 
 ## Suggested prereq
 
-The Sagan team suggests using liblognorm. While they state it's available for Debian through apt, the suggested method is using git. Here's from the liblognorm website (https://wiki.quadrantsec.com/bin/view/Main/LibLogNorm, which was taken from http://www.liblognorm.com/help/first-steps-using-liblognorm/):
+The Sagan team suggests using liblognorm. While they state it's available for Debian through apt, the suggested method is using git.
+
+If you decide to install this, you'll need to run the following command for the command snippet that follows in this section:
+
+<pre>sudo apt-get install autoconf</pre>
+
+Here's from the liblognorm website (https://wiki.quadrantsec.com/bin/view/Main/LibLogNorm, which was taken from http://www.liblognorm.com/help/first-steps-using-liblognorm/):
 
 In order to install from the 'git' resource, open a terminal and enter these commands in this order:
 <pre>
