@@ -5,6 +5,8 @@ Quick Note: The latest install instructions can always be found here: https://wi
 Use apt to download libpcre (required by Sagan) and dumbnet (required for unified2 logging, so required for use with Snorby).
 <pre>apt-get install libpcre3-dev libpcre3 libdumbnet1 libdumbnet-dev</pre>
 
+Depending upon if you're using mysql or postgres, you'll run `sudo apt-get install libmysqlclient15-dev` or `sudo apt-get install postgresql-server-dev-8.4`, respectively.
+
 ## Suggested prereq
 
 The Sagan team suggests using liblognorm. While they state it's available for Debian through apt, the suggested method is using git.
@@ -48,6 +50,29 @@ Run <pre>tar -zxvf sagan-current.tar.gz && cd sagan-0.2.0/</pre>
 
 ## Installation
 
-<pre>./configure && make && sudo make install</pre>
+Sagan tries to compile with all options. Snorby supports emailing and I don't see the point in doubling up email, so we'll use the --disable-esmtp flag. For the moment, we're not using Prelude, so we'll disable it with the --disable-prelude flag.
+
+If you're using mysql for the database, type:
+
+<pre>./configure --disable-esmtp --disable-postgresql --disable-prelude && make && sudo make install</pre>
+
+If you're using postgres for the database, type:
+
+<pre>./configure --disable-esmtp --disable-mysql --disable-prelude && make && sudo make install</pre>
+
+## Logging
+
+Sagan's configuration file should be located at /usr/local/etc/sagan.conf. Find the line that says "output unified2: filename sagan.u2, limit 128" and uncomment it.
+
+vs
+
+
+sagan_hostname sagan
+sagan_interface syslog
+sagan_filter none
+sagan_detail 1
+
+output database: log, mysql, user=sagan password=secret dbname=snorby host=localhost
+
 
 [[Back to Snorby E-Book|Snorby E-Book]]
