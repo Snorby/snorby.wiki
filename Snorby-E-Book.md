@@ -9,7 +9,7 @@
 [[Installation|Ubuntu 1.9.2 without RVM by Eric Peters]]<br>
 [[Enabling Full Packet Capture (OpenFPC)  (in progress)|Enabling Full Packet Capture]]<br>
 ## Installing an IDS
-[[Installing a Database Server  (in progress)|Installing a Database Server]]<br>
+[[Installing a Database Server|Installing a Database Server]]<br>
 [[Installing Snort  (in progress)|Installing Snort]]<br>
 [[Installing Suricata  (in progress)|Installing Suricata]]<br>
 [[Installing Sagan  (in progress)|Installing Sagan]]<br>
