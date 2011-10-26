@@ -93,6 +93,10 @@ output database: alert, postgresql, user=snort dbname=snort
 
 Modify it for your needs. If Snorby isn't located on this sensor, change the host to the IP of the server that Snorby is installed.
 
+## Clean up
+
+We will be creating the database for Snort and Snorby soon. Check for the existence of the file /etc/snort/db-pending-config and if it exists, delete it.
+
 ## Setting snort variables
 
 This is declared in /etc/snort/snort.conf.
