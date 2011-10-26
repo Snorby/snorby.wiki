@@ -22,4 +22,4 @@ rails -v</pre>
 
 This is the worst option. But if you're bashful or have another reason why you don't want to use the first two options, send us an e-mail at support@snorby.org. Follow the steps under Mailing List on what output to send us. And consider before doing this, sending direct e-mails do not help the community as much as sending to the mailing list.
 
-[[Back to Snorby E-Book|Snorby Book]]
+[[Back to Snorby E-Book|Snorby E-Book]]
