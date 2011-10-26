@@ -1,6 +1,7 @@
 ## Database Schema
 
 ### show tables;
+<pre>
 +------------------+
 | Tables_in_snorby |
 +------------------+
@@ -32,6 +33,6 @@
 | udphdr           |
 | users            |
 +------------------+
-
+</pre>
 
 [[Back to Snorby E-Book|Snorby E-Book]]
