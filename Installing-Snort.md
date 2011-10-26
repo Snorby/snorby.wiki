@@ -80,11 +80,30 @@ It's now time to create the Snort database. Earlier, you had your choice of post
 
 ## Logging Snort to a Mysql Database
 
+Edit /etc/snort/snort.conf, and add the following line:
+
+output database: alert, mysql, user=root password=password dbname=snorby host=localhost
+
+Modify it for your needs. If Snorby isn't located on this sensor, change the host to the IP of the server that Snorby is installed.
 
 ## Logging Snort to a Postgres Database
 
+Edit /etc/snort/snort.conf, and add the following line:
+
+output database: alert, postgresql, user=snort dbname=snort
+
+Modify it for your needs. If Snorby isn't located on this sensor, change the host to the IP of the server that Snorby is installed.
+
 ## Setting snort variables
-$HOME_NET
-$EXTERNAL_NET
+
+This is declared in /etc/snort/snort.conf.
+
+Important variables: $HOME_NET, $EXTERNAL_NET
+
+These variables are used in the rules you run. $HOME_NET should be set to your internal IP schema. In my lab, my computers get 10.0.0.1 - 10.0.0.255. So I will set this line to:
+
+<pre>var $HOME_NET 10.0.0.0/24</pre>
+
+Typically $EXTERNAL_NET will be set to any. This is describing the internet.
 
 [[Back to Snorby Book|Snorby E-Book]]
