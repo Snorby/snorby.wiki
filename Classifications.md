@@ -11,3 +11,8 @@
 | events_count | int(11)          | YES  | MUL | 0       |                |
 +--------------+------------------+------+-----+---------+----------------+
 </pre>
+
+
+[[Back to Database Schema|Database Schema]]
+
+[[Back to Snorby E-Book|Snorby E-Book]]
