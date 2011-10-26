@@ -4,12 +4,14 @@
                                              
 Let’s install Ruby 1.9.2 and Rails 3 stable on Ubuntu. I’m going to use just one Ruby version so I'm not going to use RVM (Ruby Version Manager) and this will be built from source. This is valid for Ubuntu 10.04, 32 bit. And possibly (not tested) on 64bit and older versions. 
 
+-- Updated doc for Ubuntu 11.04, ruby 1.9.2 p290 -- jbc
+
 We are going to need to install required files to compile Ruby 
-<pre>sudo apt-get install gcc g++ build-essential libssl-dev libreadline5-dev zlib1g-dev linux-headers-generic libsqlite3-dev libxslt-dev libxml2-dev imagemagick libmysqlclient-dev libmagick9-dev git-core mysql-server wkhtmltopdf</pre> 
+<pre>sudo apt-get install gcc g++ build-essential libssl-dev libreadline5-dev zlib1g-dev linux-headers-generic libsqlite3-dev libxslt-dev libxml2-dev imagemagick libmysqlclient-dev libmagick9-dev git-core mysql-server wkhtmltopdf git</pre> 
 Now download Ruby 1.9.2 sources, unpack them and install: 
-<pre>sudo wget ftp://ftp.ruby-lang.org//pub/ruby/1.9/ruby-1.9.2-p0.tar.gz
-tar -xvzf ruby-1.9.2-p0.tar.gz
-cd ruby-1.9.2-p0/
+<pre>sudo wget ftp://ftp.ruby-lang.org/pub/ruby/1.9/ruby-1.9.2-p290.tar.gz
+tar -xvzf ruby-1.9.2-p290.tar.gz
+cd ruby-1.9.2-p290/
 sudo ./configure --prefix=/usr/local/ruby && sudo make &amp;&amp; sudo make install</pre> 
 Add path to binary Ruby files.&nbsp;You need to add in the PATH variable that path - /usr/local/ruby/bin, should look something like this: 
 <pre>sudo nano /etc/environment
@@ -24,11 +26,11 @@ Now create a symbolic link for ruby and gem program
 sudo ln -s /usr/local/ruby/bin/gem /usr/bin/gem</pre> 
 Ruby 1.9.2 already includes Rubygems, so you do not have to install it. 
 
-Check that Ruby is installed properly:&nbsp;You should see something like this:''ruby 1.9.2p0 (2010-08-18 revision 29036) [x86_64-linux]&nbsp;'' 
+Check that Ruby is installed properly:&nbsp;You should see something like this:''ruby 1.9.2p290 (2011-07-09 revision 32553) [i686-linux]&nbsp;'' 
 <pre>ruby -v</pre> 
 
 Now install the required gem packages, including Rails 3.: 
-<pre>sudo gem install tzinfo builder memcache-client rack rack-test erubis mail text-format bundler thor i18n sqlite3-ruby
+<pre>sudo gem install tzinfo builder memcache-client rack rack-test erubis mail text-format bundler thor i18n sqlite3-ruby rdoc
 
 sudo gem install rack-mount --version=0.4.0
 
@@ -39,8 +41,10 @@ You should see the version number 3.0.0. Otherwise, try to execute command sourc
 
 <br> 
 
-Create a directory for the snorby files and change to that directory, then download the latest bleeding edge release via git.
+Change to the directory one-level higher than where you want to place Snorby files (i.e.: I put my instance of Snorby in /usr/local/src/). Then download the latest bleeding edge release via git.
 <pre>git clone git://github.com/Snorby/snorby.git</pre> 
+
+In this case, git will now download all source code files into the directory /usr/local/src/snorby/.
 
 Noob Comment by Praxi: I made a directory called snorby, changed to that directory, then ran the git command (with a sudo of course), git downloaded it to my directory as a directory.  I ended up with /var/www/apps/snorby/snorby/
 
@@ -84,7 +88,21 @@ with
 Run The Snorby Setup 
 <pre>rake snorby:setup</pre>
 
-Note If you get the following error: No such file or directory - /root/snorby/tmp/snorby_packaged_uncompressed.js Create the following directories in the Snorby root dir: log/ &amp; tmp/ 
+Note: If you get:
+
+<pre>$ rake snorby:setup
+(in /usr/local/src/snorby)
+rake aborted!
+no such file to load -- openssl</pre> 
+
+I had to run:
+
+<pre>cd ~/ruby-1.9.2-p290/ext/openssl
+ruby extconf.rb
+make
+sudo make install
+</pre>
+Note: If you get the following error: No such file or directory - /root/snorby/tmp/snorby_packaged_uncompressed.js Create the following directories in the Snorby root dir: log/ &amp; tmp/ 
 <pre>mkdir log
 
 mkdir tmp</pre>
@@ -98,6 +116,7 @@ Note: If you get the error "uninitialized constant Rake::DSL" it appears to be s
 Once all options have been configured we can now try and start it up. From the base Snorby dir run: 
 <pre>rails s
 </pre> 
+
 Make sure you start the Snorby Worker from the Administration page. Or if that fails to start the worker, we can start it by hand by a couple ways listed bellow. 
 <pre>
 ruby script/delayed_job start
