@@ -35,6 +35,10 @@ This largely depends on if you enable OpenFPC (Full Packet Capture). Without it,
 
 Using barnyard2 and unified2, disk I/O doesn't seem to be much of an issue.
 
+### Logging
+
+Placeholder for discussion of logging straight with sql or barnyard2.
+
 ### Picking a ruleset
 
 Emerging Threats (http://www.emergingthreats.com/) - great for knowing a system is compromised. It's free, and anyone can contribute. Supports Suricata and Snort.
