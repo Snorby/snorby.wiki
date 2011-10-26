@@ -5,11 +5,11 @@
 +------------------+
 | Tables_in_snorby |
 +------------------+
-| caches           |
-| classifications  |
-| daily_caches     |
-| data             |
-| delayed_jobs     |
+| [[caches|caches]]           |
+| [[classifications|classifications]]  |
+| [[daily_caches|daily_caches]]     |
+| [[data|data]]             |
+| [[delayed_jobs||delayed_jobs]]     |
 | detail           |
 | encoding         |
 | event            |
