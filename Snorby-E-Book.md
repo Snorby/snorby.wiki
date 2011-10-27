@@ -21,6 +21,7 @@
 [[Deploying with Nginx  (in progress)|Deploying with Apache]]<br>
 [[Adding Sensors  (in progress)|Adding Sensors]]<br>
 [[Snort Rule Updates  (in progress)|Snort Rule Updates]]<br>
+[[Rule Lookups  (in progress)|Rule Lookups]]<br>
 [[Securing Snorby Install  (in progress)|Securing Snorby Install]]<br>
 ## Additional Material
 [[Migrating from BASE  (in progress)|Migrating from BASE]]<br>
