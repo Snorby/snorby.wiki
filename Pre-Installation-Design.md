@@ -37,7 +37,7 @@ Using barnyard2 and unified2, disk I/O doesn't seem to be much of an issue.
 
 ### Logging
 
-You can either have your IDS log to the database directly, or use barnyard (http://barnyard.sourceforge.net/). Using barnyard is preferred because it takes the load off the IDS from having to perform the logging.
+You can either have your IDS log to the database directly, or use barnyard2 (http://www.securixlive.com/barnyard2/). Using barnyard2 is preferred because it takes the load off the IDS from having to perform the logging.
 
 ### Picking a ruleset
 
