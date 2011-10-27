@@ -10,7 +10,7 @@
 [[Enabling Full Packet Capture (OpenFPC)  (in progress)|Enabling Full Packet Capture]]<br>
 ## Installing an IDS
 [[Installing a Database Server|Installing a Database Server]]<br>
-[[Installing Barnyard|Installing Barnyard]]
+[[Installing Barnyard|Installing Barnyard]]<br>
 [[Installing Snort|Installing Snort]]<br>
 [[Installing Suricata  (in progress)|Installing Suricata]]<br>
 [[Installing Sagan  (in progress)|Installing Sagan]]<br>
