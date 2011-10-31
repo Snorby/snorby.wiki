@@ -48,7 +48,7 @@ Download and install Ruby (1.9.2):
 	./configure
 	make
 	make install
-        cd /usr/local/src/ext/openssl
+	cd /usr/local/src/ext/openssl
 	ruby extconf.rb
 	make && make install
 
