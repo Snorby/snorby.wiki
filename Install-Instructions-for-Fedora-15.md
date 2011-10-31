@@ -40,8 +40,6 @@ Once all options have been configured we can now try and start it up. From the b
 <pre>rails server
 </pre> 
 
--------- below is everything from the Ubuntu install docs (untested, will finish this weekend) ----------
-
 Make sure you start the Snorby Worker from the Administration page. Or if that fails to start the worker, we can start it by hand by a couple ways listed bellow. 
 
 <pre>
