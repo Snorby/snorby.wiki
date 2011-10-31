@@ -17,7 +17,7 @@ This tutorial explains how to install Snorby 2.3.10 from sources on a Ubuntu 11.
 
 2) Make sure your system is up to date :
 	
-	<pre>apt-get update && apt-get upgrade </pre>
+	apt-get update && apt-get upgrade
 
 3) Install some prerequisites available from the packages:
 
