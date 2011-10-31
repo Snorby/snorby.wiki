@@ -6,7 +6,7 @@ Welcome to the snorby wiki! *Bare with us, this wiki is a work in progress.*
 
 Install Instructions:
 
-[[Install instructions for Ubuntu|Ubuntu 1.9.2 without RVM by Eric Peters]]
+[[Install instructions for Ubuntu (10.04 and 11.04)|Ubuntu 1.9.2 without RVM by Eric Peters]]
 
 [[Install help and notes|Installation Help]]
 
