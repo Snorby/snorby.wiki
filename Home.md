@@ -8,7 +8,7 @@ Install Instructions:
 
 [[Install instructions for Ubuntu (10.04 and 11.04)|Ubuntu 1.9.2 without RVM by Eric Peters]]
 
-[[Install instructions for Ubuntu (11.10)|Ubuntu 11.10 by Andrea Rossi]]
+[[Install instructions for Ubuntu (11.10)|Ubuntu 11.10 by Andrea Modesto Rossi]]
 
 [[Install help and notes|Installation Help]]
 
