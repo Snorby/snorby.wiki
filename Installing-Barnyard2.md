@@ -97,9 +97,7 @@ Now we set up the script we just made so that it is run at boot time and shutdow
 cp barnyard2 /etc/init.d/
 update-rc.d barnyard2 defaults 21 00</pre>
 
-## Sagan Specific
-
-Now we reboot our machine and do the usual tests (the mysql 'count' query, etc.) to make sure barnyard2 is working with snort. If the database is consistently given more and more data, then everything works so far.
+Now we reboot our machine and do the usual tests (the mysql 'count' query, etc.) to make sure barnyard2 is working with your IDS. If the database is consistently given more and more data, then everything works so far.
 
 The mysql count query they suggest is as follows (except a minor change in the db name, adapted for this tutorial):
 
@@ -109,5 +107,10 @@ mysql -u root -p
 mysql> use snorby;
 mysql> select count(*) from event;
 </pre>
+
+## Sagan Specific
+
+
+
 
 [[Back to Snorby E-Book|Snorby E-Book]]
