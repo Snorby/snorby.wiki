@@ -54,6 +54,8 @@ config logdir: /var/log/barnyard2/
 
 config waldo_file: /var/log/barnyard2/barnyard2.waldo
 
+## Snort Specific
+
 ### Test Run
 
 Take barnyard2 for a test run:
@@ -94,6 +96,8 @@ Now we set up the script we just made so that it is run at boot time and shutdow
 <pre>chmod 700 barnyard2
 cp barnyard2 /etc/init.d/
 update-rc.d barnyard2 defaults 21 00</pre>
+
+## Sagan Specific
 
 Now we reboot our machine and do the usual tests (the mysql 'count' query, etc.) to make sure barnyard2 is working with snort. If the database is consistently given more and more data, then everything works so far.
 
