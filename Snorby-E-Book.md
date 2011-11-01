@@ -13,7 +13,7 @@
 [[Installing Barnyard2|Installing Barnyard2]]<br>
 [[Installing Snort|Installing Snort]]<br>
 [[Installing Suricata  (in progress)|Installing Suricata]]<br>
-[[Installing Sagan  (in progress)|Installing Sagan]]<br>
+[[Installing Sagan|Installing Sagan]]<br>
 ## Configuring After Install
 [[Adding/Removing Users  (in progress)|Adding/Removing Users]]<br>
 [[Changing Passwords  (in progress)|Changing Passwords]]<br>
