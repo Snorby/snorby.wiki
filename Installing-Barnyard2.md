@@ -62,10 +62,11 @@ Take barnyard2 for a test run:
 
 ## Adding to startup
 
-Brigham Young University did a great write up on this. The following is a snippet from their article (see: https://lswiki.byu.edu/index.php/Snort,_Barnyard2,_and_Snorby):
+Brigham Young University did a great write up on this. The following is a snippet from their article, with minor grammatical and wiki formatting changes (see: https://lswiki.byu.edu/index.php/Snort,_Barnyard2,_and_Snorby):
 
-Now we create a startup script which takes care of starting up barnyard. go to your home directory and edit a file named 'barnyard2'. the following should be the contents of that file:
+Now we create a startup script which takes care of starting up barnyard2. Go to your home directory and edit a file named 'barnyard2'. The following should be the contents of that file:
 
+<pre>
 #!/bin/sh
 
 case $1 in
@@ -87,11 +88,22 @@ case $1 in
 		echo "usage: $0 (start|stop|restart)"
 	;;
 esac
-Now we set up the script we just made so that it is run at boot time and shutdown time after and before the coresponding snort script is run, respectively:
+</pre>
+Now we set up the script we just made so that it is run at boot time and shutdown time after and before the corresponding snort script is run, respectively:
 
-# chmod 700 barnyard2
-# cp barnyard2 /etc/init.d/
-# update-rc.d barnyard2 defaults 21 00
+<pre>chmod 700 barnyard2
+cp barnyard2 /etc/init.d/
+update-rc.d barnyard2 defaults 21 00</pre>
+
 Now we reboot our machine and do the usual tests (the mysql 'count' query, etc.) to make sure barnyard2 is working with snort. If the database is consistently given more and more data, then everything works so far.
+
+The mysql count query they suggest is as follows (except a minor change in the db name, adapted for this tutorial):
+
+<pre>
+mysql -u root -p
+{enter password}
+mysql> use snorby;
+mysql> select count(*) from event;
+<pre>
 
 [[Back to Snorby E-Book|Snorby E-Book]]
