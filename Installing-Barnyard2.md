@@ -50,8 +50,11 @@ output database: alert, mysql, user=snort password=password dbname=snorby host=l
 
 ## Test Run
 
-sudo /usr/local/bin/barnyard2 -c /etc/barnyard2.conf -G /etc/snort/gen-msg.map -S /etc/snort/sid-msg.map -d /var/log/snort -f snort.log -w /var/log/barnyard2/barnyard2.waldo
+Take barnyard2 for a test run:
+
+<pre>sudo /usr/local/bin/barnyard2 -c /etc/barnyard2.conf -G /etc/snort/gen-msg.map -S /etc/snort/sid-msg.map -d /var/log/snort -f snort.log -w /var/log/barnyard2/barnyard2.waldo</pre>
 
 ## Adding to startup
+
 
 [[Back to Snorby E-Book|Snorby E-Book]]
