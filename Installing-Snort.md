@@ -76,8 +76,17 @@ sudo useradd ­g snort snort
 sudo chown snort:snort /var/log/snort
 </pre>
 
+## Logging
 
-## Logging Snort to a Mysql Database
+### Logging using Barnyard2
+
+Again, this is the preferred method. Edit /etc/snort/snort.conf to make a line that reads like the following (adapted to your environment):
+
+<pre>output unified2: filename snort.out, limit 128</pre>
+
+And sure any other lines that start with "output database:" are commented out (that they have a # in front of it).
+
+### Logging Snort to a Mysql Database
 
 Edit /etc/snort/snort.conf, and add the following line:
 
@@ -85,7 +94,7 @@ output database: alert, mysql, user=root password=password dbname=snorby host=lo
 
 Modify it for your needs. If Snorby isn't located on this sensor, change the host to the IP of the server that Snorby is installed.
 
-## Configuring Sort
+## Configuring Snort
 
 If you're running Ubuntu, you can run `sudo dpkg-reconfigure snort` and skip the below, as this command will take you through the steps.
 
