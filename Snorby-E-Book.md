@@ -17,7 +17,7 @@
 ## Configuring After Install
 [[Adding/Removing Users|Adding/Removing Users]]<br>
 [[Changing Passwords|Changing Passwords]]<br>
-[[Email Settings  (in progress)|Email Settings]]<br>
+[[Email Settings|Email Settings]]<br>
 [[Deploying with Nginx  (in progress)|Deploying with Apache]]<br>
 [[Adding Sensors  (in progress)|Adding Sensors]]<br>
 [[Snort Rule Updates  (in progress)|Snort Rule Updates]]<br>
