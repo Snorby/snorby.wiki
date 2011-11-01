@@ -16,7 +16,7 @@
 [[Installing Sagan|Installing Sagan]]<br>
 ## Configuring After Install
 [[Adding/Removing Users|Adding/Removing Users]]<br>
-[[Changing Passwords  (in progress)|Changing Passwords]]<br>
+[[Changing Passwords|Changing Passwords]]<br>
 [[Email Settings  (in progress)|Email Settings]]<br>
 [[Deploying with Nginx  (in progress)|Deploying with Apache]]<br>
 [[Adding Sensors  (in progress)|Adding Sensors]]<br>
