@@ -23,6 +23,7 @@
 [[Snort Rule Updates  (in progress)|Snort Rule Updates]]<br>
 [[Rule Lookups|Rule Lookups]]<br>
 [[Securing Snorby Install  (in progress)|Securing Snorby Install]]<br>
+[[Increasing Snorby Performance  (in progress)|Increasing Snorby Performance]]<br>
 ## Additional Material
 [[Migrating from BASE  (in progress)|Migrating from BASE]]<br>
 ## Troubleshooting
