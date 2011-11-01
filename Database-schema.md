@@ -10,7 +10,7 @@
 | [[daily_caches|daily-caches]]     |
 | [[data|data]]             |
 | [[delayed_jobs|delayed-jobs]]     |
-| detail|detail]]           |
+| [[detail|detail]]           |
 | [[encoding|encoding]]         |
 | [[event|event]]            |
 | [[favorites|favorites]]        |
