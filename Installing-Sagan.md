@@ -64,7 +64,8 @@ If you're using postgres for the database, type:
 
 ### With Barnyard2
 
-If you're using the preferred barnyard2 method, locate Sagan's configuration file( should be located at /usr/local/etc/sagan.conf). Find the line that says <pre>output unified2: filename sagan.u2, limit 128</pre> and uncomment it.
+If you're using the preferred barnyard2 method, locate Sagan's configuration file( should be located at /usr/local/etc/sagan.conf). Find the line that says <pre>output unified2: filename sagan.u2, limit 128</pre>
+ and uncomment it.
 
 ### Without Barnyard2
 
