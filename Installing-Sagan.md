@@ -62,10 +62,13 @@ If you're using postgres for the database, type:
 
 ## Logging
 
-Sagan's configuration file should be located at /usr/local/etc/sagan.conf. Find the line that says "output unified2: filename sagan.u2, limit 128" and uncomment it.
+### With Barnyard2
 
-vs
+If you're using the preferred barnyard2 method, locate Sagan's configuration file( should be located at /usr/local/etc/sagan.conf). Find the line that says <pre>output unified2: filename sagan.u2, limit 128<pre> and uncomment it.
 
+### Without Barnyard2
+
+If you did not decide to use barnyard2, use the same Sagan config file and use the following lines with your own information:
 
 sagan_hostname sagan
 sagan_interface syslog
