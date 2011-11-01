@@ -15,4 +15,8 @@ If you want to make this user an administrator too, it is available on the same 
 
 Finish by clicking Update Settings.
 
+## Remove User
+
+Go to Administration -> Users. The users will be listed on that page. By clicking the trash can next to their name (under the column that says "Destroy"), you will remove their account to your Snorby instance.
+
 [[Back to Snorby E-Book|Snorby E-Book]]
