@@ -64,18 +64,18 @@ If you're using postgres for the database, type:
 
 ### With Barnyard2
 
-If you're using the preferred barnyard2 method, locate Sagan's configuration file( should be located at /usr/local/etc/sagan.conf). Find the line that says <pre>output unified2: filename sagan.u2, limit 128<pre> and uncomment it.
+If you're using the preferred barnyard2 method, locate Sagan's configuration file( should be located at /usr/local/etc/sagan.conf). Find the line that says <pre>output unified2: filename sagan.u2, limit 128</pre> and uncomment it.
 
 ### Without Barnyard2
 
 If you did not decide to use barnyard2, use the same Sagan config file and use the following lines with your own information:
 
-sagan_hostname sagan
+<pre>sagan_hostname sagan
 sagan_interface syslog
 sagan_filter none
 sagan_detail 1
 
-output database: log, mysql, user=sagan password=secret dbname=snorby host=localhost
+output database: log, mysql, user=sagan password=secret dbname=snorby host=localhost</pre>
 
 
 [[Back to Snorby E-Book|Snorby E-Book]]
