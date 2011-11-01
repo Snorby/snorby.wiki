@@ -48,19 +48,19 @@ config hostname: localhost -> Change to the hostname of your box (you can type `
 
 config interface: eth0 -> Change this line to the interface you are going to listen on.
 
-output database: log, mysql, user=snort password=password dbname=snorby host=localhost -> Add in the proper details for this line (your database type, credentials, database name and the IP of the db server).
+output database: log, mysql, user=snorby password=password dbname=snorby host=localhost -> Add in the proper details for this line (your database type, credentials, database name and the IP of the db server).
 
 config logdir: /var/log/barnyard2/
 
 config waldo_file: /var/log/barnyard2/barnyard2.waldo
 
-## Test Run
+### Test Run
 
 Take barnyard2 for a test run:
 
 <pre>sudo /usr/local/bin/barnyard2 -c /etc/barnyard2.conf -G /etc/snort/gen-msg.map -S /etc/snort/sid-msg.map -d /var/log/snort -f snort.log -w /var/log/barnyard2/barnyard2.waldo</pre>
 
-## Adding to startup
+### Adding to startup
 
 Brigham Young University did a great write up on this. The following is a snippet from their article, with minor grammatical and wiki formatting changes (see: https://lswiki.byu.edu/index.php/Snort,_Barnyard2,_and_Snorby):
 
@@ -104,6 +104,6 @@ mysql -u root -p
 {enter password}
 mysql> use snorby;
 mysql> select count(*) from event;
-<pre>
+</pre>
 
 [[Back to Snorby E-Book|Snorby E-Book]]
