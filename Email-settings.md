@@ -34,4 +34,6 @@ ActionMailer::Base.sendmail_settings = {
 
 ## Editing the Report Sender
 
+This is configured under the Administrator account in the Snorby web interface. Go to Administration -> and change "Company email" to the email address you want your reports to come from.
+
 [[Back to Snorby E-Book|Snorby E-Book]]
