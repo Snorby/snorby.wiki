@@ -9,7 +9,7 @@
 | [[classifications|classifications]]  |
 | [[daily_caches|daily_caches]]     |
 | [[data|data]]             |
-| [[delayed_jobs||delayed_jobs]]     |
+| [[delayed_jobs|delayed_jobs]]     |
 | detail           |
 | encoding         |
 | event            |
