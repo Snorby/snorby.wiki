@@ -15,7 +15,7 @@
 [[Installing Suricata  (in progress)|Installing Suricata]]<br>
 [[Installing Sagan|Installing Sagan]]<br>
 ## Configuring After Install
-[[Adding/Removing Users  (in progress)|Adding/Removing Users]]<br>
+[[Adding/Removing Users|Adding/Removing Users]]<br>
 [[Changing Passwords  (in progress)|Changing Passwords]]<br>
 [[Email Settings  (in progress)|Email Settings]]<br>
 [[Deploying with Nginx  (in progress)|Deploying with Apache]]<br>
