@@ -42,11 +42,17 @@ sudo cp etc/barnyard2.conf /etc/
 
 Edit the config file (/etc/barnyard2.conf):
 
+config daemon
+
 config hostname: localhost -> Change to the hostname of your box (you can type `hostname` at a terminal to determine what this is).
 
 config interface: eth0 -> Change this line to the interface you are going to listen on.
 
-output database: alert, mysql, user=snort password=password dbname=snorby host=localhost -> Add in the proper details for this line (your database type, credentials, database name and the IP of the db server).
+output database: log, mysql, user=snort password=password dbname=snorby host=localhost -> Add in the proper details for this line (your database type, credentials, database name and the IP of the db server).
+
+config logdir: /var/log/barnyard2/
+
+config waldo_file: /var/log/barnyard2/barnyard2.waldo
 
 ## Test Run
 
@@ -56,5 +62,36 @@ Take barnyard2 for a test run:
 
 ## Adding to startup
 
+Brigham Young University did a great write up on this. The following is a snippet from their article (see: https://lswiki.byu.edu/index.php/Snort,_Barnyard2,_and_Snorby):
+
+Now we create a startup script which takes care of starting up barnyard. go to your home directory and edit a file named 'barnyard2'. the following should be the contents of that file:
+
+#!/bin/sh
+
+case $1 in
+	start)
+		echo "starting $0..."
+		barnyard2 -d /var/log/snort -f snort.out
+		echo -e 'done.'
+	;;
+	stop)
+		echo "stopping $0..."
+		killall barnyard2
+		echo -e 'done.'
+	;;
+	restart)
+		$0 stop
+		$0 start
+	;;
+	*)
+		echo "usage: $0 (start|stop|restart)"
+	;;
+esac
+Now we set up the script we just made so that it is run at boot time and shutdown time after and before the coresponding snort script is run, respectively:
+
+# chmod 700 barnyard2
+# cp barnyard2 /etc/init.d/
+# update-rc.d barnyard2 defaults 21 00
+Now we reboot our machine and do the usual tests (the mysql 'count' query, etc.) to make sure barnyard2 is working with snort. If the database is consistently given more and more data, then everything works so far.
 
 [[Back to Snorby E-Book|Snorby E-Book]]
