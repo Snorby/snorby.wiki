@@ -25,6 +25,6 @@ After downloading, extract and install.
 tar -zxvf openfpc-*.tgz 
 cd openfpc*/
 sudo ./openfpc-install.sh  install
-
+</pre>
 
 [[Back to Snorby E-Book|Snorby E-Book]]
