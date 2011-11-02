@@ -1,7 +1,7 @@
 # Table of Contents
 
 ## Pre-Install Considerations
-[[Why Snorby? And other questions answered|Why Snorby]]<br>
+[[The What and Why of Snorby|What and Why of Snorby]]<br>
 [[Snort vs Suricata vs Sagan|Snort vs Suricata vs Sagan]]<br>
 [[Pre-Installation Design (e.g.: Sizing Deployments)|Pre-Installation Design]]<br>
 [[Picking a Database (Mysql vs Postgres)|Installing a Database]]<br>
