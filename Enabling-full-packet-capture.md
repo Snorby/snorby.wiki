@@ -1,6 +1,6 @@
 ## Intro
 
-OpenFPC is kickass.
+OpenFPC is kickass. www.openfpc.com
 
 ## Installation
 
