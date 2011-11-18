@@ -33,7 +33,7 @@
 1. Logout of SSH  
 1. Connect SPAN cable to eth1 interface  
 1. Configure network interfaces to static IPs.  NOTE: I’ve experienced some odd DNS behavior and have had to reboot or restart the network interfaces twice before I was able to reach it.  There may be an Ubuntu bug associated with this behavior or I have un-support NICs.  
-1. Reboot the server using the Insta-Snorby configuration console  
+1. Reboot the server  
 ** Creating a By-Pass File (BPF) to Ignore Specified Traffic
 1. vim /etc/snort/ignore.bpf (to create file and insert the following)
 
@@ -42,12 +42,11 @@ not (src host 10.23.15.30 or src host 10.23.15.31)
 
 Config bpf_file: ignore.bpf
 
-**Manually Clear/Update Dashboard:**  
-go to the main snorby directory (in my case it is /var/www/snorby)  
-then execute this command: sudo rails c  
-follwed by these commands:  
+** Manually Clear/Update Dashboard:  
+1. Cd to the main snorby directory (in my case it is /var/www/snorby) and execute this command: *rails c*  
+1. followed by these commands:  
 Snorby::Jobs.clear_cache(true)  
 Snorby::Jobs.run_now!  
 
-**Run Pulledpork Manually:**  
+** Run Pulledpork Manually:
 /root/pulledpork-0.6.1/pulledpork.pl -c /root/pulledpork-0.6.1/etc/pulledpork.conf -H -v >> /var/log/pulledpork 2>&1 
