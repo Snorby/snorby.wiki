@@ -45,8 +45,8 @@
 1. Edit /var/www/snorby/config/database.yml as necessary
 1. Edit /var/www/snorby/config/snorby_config.yml as necessary
 ** Final Steps
+1. Configure network interfaces to static IPs at /etc/network/interfaces
 1. Connect SPAN cable to eth1 interface  
-1. Configure network interfaces to static IPs at /etc/network/interfaces  
 1. Reboot the server
 1. Login to Snorby web interface as snorby@snorby.org and configure Admin settings
 ** Other Procedures for your reference:
@@ -67,7 +67,7 @@ Config bpf_file: ignore.bpf
 1. Cd to the main snorby directory (in my case it is /var/www/snorby) and execute these commands:
 1. rails c
 1. Snorby::Jobs.reset_cache(:all, true)
-*** Hard Reset of Snorby (*all Snorby data will be lost!!!*)
+*** Hard Reset of Snorby (WARNING - all Snorby data and admin settings will be lost!!!)
 1. Cd to the main snorby directory (in my case it is /var/www/snorby) and execute the following commands: 
 1. rake snorby:hard_reset
 1. rails c
