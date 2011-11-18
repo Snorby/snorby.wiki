@@ -1,4 +1,4 @@
-1. Put LAN connection on eth0 (management network interface)
+1. Put LAN connection on eth0 (management network interface)  
 1. Install Insta-Snorby by following the Insta-Snorby Configuration Console  
 * Enter your Oinkcode  
 * Install the security updates  
