@@ -1,24 +1,22 @@
 1. Put LAN connection on eth0 (management network interface)
-1. Have SPAN connection ready
-1. Have Oinkcode handy 
+1. Have SPAN connection ready (will go on eth1)
+1. Have your Oinkcode handy 
 ** Install Insta-Snorby by following the Insta-Snorby Configuration Console  
 1. Enter your Oinkcode  
 1. Install the security updates  
 ** SSH to the server and configure the following:  
 1. NTP – Edit /etc/ntp.conf (add your own ntp server)  
-1. Apache Ports – Edit /etc/apache2/ports.conf to disable listening on port 80 (if desired)  
-Comment out (add “#”) at the start of both lines referencing port 80  
-Restart command is “/etc/init.d/apache2 restart” or wait until reboot  
-1. Change Snort monitoring port to eth1 (SPAN interface)  
-1. Change interface to eth1 in /usr/lib/inithooks/everyboot.d/88snortstart  
-1. Change interface to eth1 in /etc/snort/barnyard2.conf  
+1. Apache Ports – Edit /etc/apache2/ports.conf to disable listening on port 80 (if desired) comment out (add “#”) at the start of both lines referencing port 80 and restart by entering: “/etc/init.d/apache2 restart” or simply wait until reboot later
+1. Set Snort monitoring port to eth1 (SPAN interface)  
+1. Set interface to eth1 in /usr/lib/inithooks/everyboot.d/88snortstart  
+1. Set interface to eth1 in /etc/snort/barnyard2.conf  
 1. Identify and kill snort and barnyard processes using "ps aux | grep snort"  
 1. Restart snort: "/usr/local/bin/snort -g snort -u snort -c /etc/snort/snort.conf -i eth1 -D
 1. Restart barnyard: /usr/local/bin/barnyard2 -c /etc/snort/barnyard2.conf -G /etc/snort/gen-msg.map -S /etc/sid-msg.map -d /var/log/snort -f snort.u2 -w /var/log/snort/barnyard2.waldo -D"  
 ** Edit /etc/snort/snort.conf  
-1. Define “$HOME_NET” and “$EXTERNAL_NET” variables  
-1. Consider and edit all other lines with caution.  https://www.snort.org/docs  
-1. Consider configuring a BPF file to dump undesired traffic  
+1. Define “$HOME_NET” and “$EXTERNAL_NET” variables
+1. Consider and edit all other modifications with caution.  https://www.snort.org/docs  
+1. Consider configuring a BPF file to dump undesired traffic (See procedure referenced below...)
 ** Pulledpork 0.6.1 Fix (Still Testing)
 *** This version of pulledpork contains an incorrect version reference to 0.5.0 in the following files:  
 1. /usr/lib/inithooks/bin/pulledpork.py  
@@ -35,6 +33,15 @@ Restart command is “/etc/init.d/apache2 restart” or wait until reboot
 Connect SPAN cable to eth1 interface  
 1. Configure network interfaces to static IPs.  NOTE: I’ve experienced some odd DNS behavior and have had to reboot or restart the network interfaces twice before I was able to reach it.  There may be an Ubuntu bug associated with this behavior or I have un-support NICs.  
 1. Reboot the server using the Insta-Snorby configuration console  
+
+** Creating a TCPDump By-Pass File (BPF) to Ignore Specified Traffic
+1. cd /etc/snort
+1. vim ignore.bpf (to create file and insert the following)
+	not (src host 10.23.15.30 or src host 10.23.15.31)
+
+1. vim snort.conf (to add the following lines under “Step #2”)
+	# Reference to BPF file
+	Config bpf_file: ignore.bpf
 
 **Manually Clear/Update Dashboard:**  
 go to the main snorby directory (in my case it is /var/www/snorby)  
