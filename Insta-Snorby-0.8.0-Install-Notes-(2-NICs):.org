@@ -1,10 +1,10 @@
-1. Put LAN connection on eth0 (management interface)
+1. Put LAN connection on eth0 (management network interface)
 1. Install Insta-Snorby by following the Insta-Snorby Configuration Console  
-1. Enter your Oinkcode  
-1. Install the security updates  
-** SSH to the server and configure the following:  
-1. NTP – Edit /etc/ntp.conf (add your own ntp server)  
-1. Apache Ports – Edit /etc/apache2/ports.conf to disable listening on port 80 (if desired)  
+* Enter your Oinkcode  
+* Install the security updates  
+1. SSH to the server and configure the following:  
+* NTP – Edit /etc/ntp.conf (add your own ntp server)  
+* Apache Ports – Edit /etc/apache2/ports.conf to disable listening on port 80 (if desired)  
 * Comment out (add “#”) at the start of both lines referencing port 80  
 * Restart command is “/etc/init.d/apache2 restart” or wait until reboot  
 1. Change Snort monitoring port to eth1 (SPAN interface)  
