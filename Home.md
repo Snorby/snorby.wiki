@@ -16,7 +16,7 @@ Install Instructions:
 
 [[Change Snort Barnyard interface on Insta Snorby 0.5 |Change Snort Barnyard interface on Insta Snorby 0.5]]
 
-[[Insta-Snorby 0.8.0 Install Notes (Rough Draft)|Insta-Snorby-0.8.0-Install-Notes-(Rough-Draft)]]
+[[Insta-Snorby 0.8.0 Install Notes (Revised)|Insta-Snorby-0.8.0-Install-Notes-(Revised)]]
 
 ###Helpful links
 
