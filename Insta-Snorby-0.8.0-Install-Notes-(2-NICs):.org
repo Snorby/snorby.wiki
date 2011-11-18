@@ -37,11 +37,12 @@ Connect SPAN cable to eth1 interface
 ** Creating a By-Pass File (BPF) to Ignore Specified Traffic
 1. cd /etc/snort
 1. vim ignore.bpf (to create file and insert the following)
-	not (src host 10.23.15.30 or src host 10.23.15.31)
 
+not (src host 10.23.15.30 or src host 10.23.15.31)
 1. vim snort.conf (to add the following lines under “Step #2”)
-	# Reference to BPF file
-	Config bpf_file: ignore.bpf
+
+# Reference to BPF file
+Config bpf_file: ignore.bpf
 
 **Manually Clear/Update Dashboard:**  
 go to the main snorby directory (in my case it is /var/www/snorby)  
