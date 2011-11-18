@@ -7,7 +7,7 @@ Have Oinkcode handy
 ** SSH to the server and configure the following:  
 1. NTP – Edit /etc/ntp.conf (add your own ntp server)  
 1. Apache Ports – Edit /etc/apache2/ports.conf to disable listening on port 80 (if desired)  
-Comment out (add “#”) at the start of both lines referencing port 80  
+Comment out (add “#”) at the start of both lines referencing port 80
 Restart command is “/etc/init.d/apache2 restart” or wait until reboot  
 1. Change Snort monitoring port to eth1 (SPAN interface)  
 1. Change interface to eth1 in /usr/lib/inithooks/everyboot.d/88snortstart  
