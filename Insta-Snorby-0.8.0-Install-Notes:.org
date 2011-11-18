@@ -1,4 +1,3 @@
-** Insta-Snorby 0.8.0 Install Notes:
 1. Put LAN connection on eth0 (management interface)
 1. Install Insta-Snorby by following the Insta-Snorby Configuration Console  
 1. Initially set eth0 as the Snort monitoring port
