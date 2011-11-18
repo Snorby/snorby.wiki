@@ -26,7 +26,7 @@
 1. /root/crontmp
 1. /root/pulledpork-0.6.1/etc/pulledpork.conf (*last line MUST reference “0.6.0” instead of “0.6.1”*)
 1. Test pulledpork by running it manually:  /root/pulledpork-0.6.1/pulledpork.pl -c /root/pulledpork-0.6.1/etc/pulledpork.conf -H -v >> /var/log/pulledpork 2>&1 
-1. Check the modified date/time stamp on: /etc/snort/rules/snort.rules file or the log data at: /var/log/pulledpork
+1. Check the date/time stamp on: /etc/snort/rules/snort.rules file or the log data at: /var/log/pulledpork
 ** Openfpc Fix
 1. /usr/lib/inithooks/bin/interface_select.py contains a reference to version 0.4-267, which should be 0.6-314.   
 1. Change interface to eth1 in /etc/openfpc/openfpc-default.conf  
