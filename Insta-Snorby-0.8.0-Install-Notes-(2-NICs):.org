@@ -1,6 +1,6 @@
-Put LAN connection on eth0 (management network interface)
-Have SPAN connection ready
-Have Oinkcode handy 
+1. Put LAN connection on eth0 (management network interface)
+1. Have SPAN connection ready
+1. Have Oinkcode handy 
 ** Install Insta-Snorby by following the Insta-Snorby Configuration Console  
 1. Enter your Oinkcode  
 1. Install the security updates  
@@ -15,17 +15,18 @@ Restart command is “/etc/init.d/apache2 restart” or wait until reboot
 1. Identify and kill snort and barnyard processes using "ps aux | grep snort"  
 1. Restart snort: "/usr/local/bin/snort -g snort -u snort -c /etc/snort/snort.conf -i eth1 -D
 1. Restart barnyard: /usr/local/bin/barnyard2 -c /etc/snort/barnyard2.conf -G /etc/snort/gen-msg.map -S /etc/sid-msg.map -d /var/log/snort -f snort.u2 -w /var/log/snort/barnyard2.waldo -D"  
-*** Snort Config – Edit /etc/snort/snort.conf  
+** Edit /etc/snort/snort.conf  
 1. Define “$HOME_NET” and “$EXTERNAL_NET” variables  
 1. Consider and edit all other lines with caution.  https://www.snort.org/docs  
 1. Consider configuring a BPF file to dump undesired traffic  
-1. Pulledpork 0.6.1 Fix (Still Testing) – This version of pulledpork contains an incorrect version reference to 0.5.0 in the following files:  
-     i.	/usr/lib/inithooks/bin/pulledpork.py  
-     ii.	/usr/lib/inithooks/bin/oinkcode.py  
-     iii.	/usr/lib/inithooks/bin/interface_select.py  
-     iv.        /var/spool/cron/crontabs/root  
-     v.	        /root/crontmp
-     vi.        /root/pulledpork-0.6.1/etc/pulledpork.conf (last line MUST reference “0.6.0” instead of “0.6.1”)
+** Pulledpork 0.6.1 Fix (Still Testing)
+*** This version of pulledpork contains an incorrect version reference to 0.5.0 in the following files:  
+1. /usr/lib/inithooks/bin/pulledpork.py  
+1. /usr/lib/inithooks/bin/oinkcode.py  
+1. /usr/lib/inithooks/bin/interface_select.py  
+1. /var/spool/cron/crontabs/root  
+1. /root/crontmp
+1. /root/pulledpork-0.6.1/etc/pulledpork.conf (*last line MUST reference “0.6.0” instead of “0.6.1”*)
    F.	Openfpc - /usr/lib/inithooks/bin/interface_select.py contains a reference to version 0.4-267, which should be 0.6-314.  http://www.openfpc.org/home  
 i.	Change interface to eth1 in /etc/openfpc/openfpc-default.conf  
    G.	Add desired linux user accounts  
