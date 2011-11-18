@@ -37,7 +37,7 @@
 1. git stash save 
 1. git pull 
 1. git stash clear 
-1. cp /tmp/database.yml config/ 
+1. cp /tmp/database.yml config/
 1. cp /tmp/snorby_config.yml config/ 
 1. bundle install - -deployment
 1. rake snorby:setup
