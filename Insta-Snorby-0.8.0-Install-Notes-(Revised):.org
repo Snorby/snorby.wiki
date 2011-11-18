@@ -44,7 +44,6 @@
 ** Snorby Configuration
 1. Edit /var/www/snorby/config/database.yml as necessary
 1. Edit /var/www/snorby/config/snorby_config.yml as necessary
-1. Edit /var/www/snorby/config/initializers/mail_config.rb as necessary
 ** Final Steps
 1. Logout of SSH  
 1. Connect SPAN cable to eth1 interface  
