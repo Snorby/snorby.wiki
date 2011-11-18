@@ -17,17 +17,18 @@
 1. Define “$HOME_NET” and “$EXTERNAL_NET” variables
 1. Consider and edit all other modifications with caution.  https://www.snort.org/docs  
 1. Consider configuring a BPF file to dump undesired traffic (See "*Creating BPF File*" procedure below...)
-** Pulledpork 0.6.1 Fix (Still Testing)
+** Pulledpork 0.6.1 Fix
 *** This version of pulledpork contains an incorrect version reference to 0.5.0 in the following files:  
 1. /usr/lib/inithooks/bin/pulledpork.py  
 1. /usr/lib/inithooks/bin/oinkcode.py  
 1. /usr/lib/inithooks/bin/interface_select.py  
 1. /var/spool/cron/crontabs/root  
 1. /root/crontmp
-*** Pulledpork version reference
-1. /root/pulledpork-0.6.1/etc/pulledpork.conf (last line MUST reference “0.6.0” instead of “0.6.1”)
+1. /root/pulledpork-0.6.1/etc/pulledpork.conf (*last line MUST reference “0.6.0” instead of “0.6.1”*)
+1. Test pulledpork by running it manually:  /root/pulledpork-0.6.1/pulledpork.pl -c /root/pulledpork-0.6.1/etc/pulledpork.conf -H -v >> /var/log/pulledpork 2>&1 
+1. Check the modified date/time stamp on: /etc/snort/rules/snort.rules file or the log data at: /var/log/pulledpork
 ** Openfpc version reference
-1. /usr/lib/inithooks/bin/interface_select.py contains a reference to version 0.4-267, which should be 0.6-314.  http://www.openfpc.org/home  
+1. /usr/lib/inithooks/bin/interface_select.py contains a reference to version 0.4-267, which should be 0.6-314.   
 1. Change interface to eth1 in /etc/openfpc/openfpc-default.conf  
 ** Final Steps
 1. Logout of SSH  
@@ -47,6 +48,3 @@ Config bpf_file: ignore.bpf
 1. followed by these commands:  
 Snorby::Jobs.clear_cache(true)  
 Snorby::Jobs.run_now!  
-
-** Run Pulledpork Manually:
-/root/pulledpork-0.6.1/pulledpork.pl -c /root/pulledpork-0.6.1/etc/pulledpork.conf -H -v >> /var/log/pulledpork 2>&1 
