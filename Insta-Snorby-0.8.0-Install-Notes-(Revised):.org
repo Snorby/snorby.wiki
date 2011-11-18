@@ -45,7 +45,6 @@
 1. Edit /var/www/snorby/config/database.yml as necessary
 1. Edit /var/www/snorby/config/snorby_config.yml as necessary
 ** Final Steps
-1. Logout of SSH  
 1. Connect SPAN cable to eth1 interface  
 1. Configure network interfaces to static IPs at /etc/network/interfaces  
 1. Reboot the server
