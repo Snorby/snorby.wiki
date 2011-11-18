@@ -2,7 +2,7 @@
 ** Install Insta-Snorby by following the Insta-Snorby Configuration Console  
 1. Enter your Oinkcode  
 1. Install the security updates  
-1. SSH to the server and configure the following:  
+*** SSH to the server and configure the following:  
 NTP – Edit /etc/ntp.conf (add your own ntp server)  
 Apache Ports – Edit /etc/apache2/ports.conf to disable listening on port 80 (if desired)  
 Comment out (add “#”) at the start of both lines referencing port 80  
