@@ -13,11 +13,11 @@ Restart command is “/etc/init.d/apache2 restart” or wait until reboot
 1. Change interface to eth1 in /usr/lib/inithooks/everyboot.d/88snortstart  
 1. Change interface to eth1 in /etc/snort/barnyard2.conf  
 1. Identify and kill snort and barnyard processes using "ps aux | grep snort"  
-Restart snort: "/usr/local/bin/snort -g snort -u snort -c /etc/snort/snort.conf -i eth1 -D
-Restart barnyard: /usr/local/bin/barnyard2 -c /etc/snort/barnyard2.conf -G /etc/snort/gen-msg.map -S /etc/sid-msg.map -d /var/log/snort -f snort.u2 -w /var/log/snort/barnyard2.waldo -D"  
-1. Snort Config – Edit /etc/snort/snort.conf  
-1. * Define “$HOME_NET” and “$EXTERNAL_NET” variables  
-1. * Consider and edit all other lines with caution.  https://www.snort.org/docs  
+1. Restart snort: "/usr/local/bin/snort -g snort -u snort -c /etc/snort/snort.conf -i eth1 -D
+1. Restart barnyard: /usr/local/bin/barnyard2 -c /etc/snort/barnyard2.conf -G /etc/snort/gen-msg.map -S /etc/sid-msg.map -d /var/log/snort -f snort.u2 -w /var/log/snort/barnyard2.waldo -D"  
+*** Snort Config – Edit /etc/snort/snort.conf  
+1. Define “$HOME_NET” and “$EXTERNAL_NET” variables  
+1. Consider and edit all other lines with caution.  https://www.snort.org/docs  
 1. Consider configuring a BPF file to dump undesired traffic  
 1. Pulledpork 0.6.1 Fix (Still Testing) – This version of pulledpork contains an incorrect version reference to 0.5.0 in the following files:  
      i.	/usr/lib/inithooks/bin/pulledpork.py  
