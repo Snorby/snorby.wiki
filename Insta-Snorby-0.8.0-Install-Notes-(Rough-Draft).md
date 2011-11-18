@@ -1,15 +1,15 @@
 ## Insta-Snorby 0.8.0 Install Notes:  
-1.	Put LAN connection on eth0 (management interface).  NOTE: Connecting more than one NIC may result in no NICs being initialized due to an Ubuntu 10.04 LTS bug.  
-2.	Install Insta-Snorby by following the Insta-Snorby Configuration Console  
-   A.	Initially set eth0 as the Snort monitoring port  
-   B.	Enter your Oinkcode  
-   C.	Install the security updates  
-3.	SSH to the server and configure the following:  
-   A.	NTP – Edit /etc/ntp.conf (add your own ntp server)  
-   B.	Apache Ports – Edit /etc/apache2/ports.conf to disable listening on port 80 (if desired)  
-     i.   Comment out (add “#”) at the start of both lines referencing port 80  
-     ii.  Restart command is “/etc/init.d/apache2 restart” or wait until reboot  
-   C.	Change Snort monitoring port to eth1 (SPAN interface)  
+### Put LAN connection on eth0 (management interface).  
+### Install Insta-Snorby by following the Insta-Snorby Configuration Console  
+1. Initially set eth0 as the Snort monitoring port
+1. Enter your Oinkcode  
+1. Install the security updates
+### SSH to the server and configure the following:  
+1. NTP – Edit /etc/ntp.conf (add your own ntp server)  
+1. Apache Ports – Edit /etc/apache2/ports.conf to disable listening on port 80 (if desired)  
+* Comment out (add “#”) at the start of both lines referencing port 80  
+* Restart command is “/etc/init.d/apache2 restart” or wait until reboot  
+1. Change Snort monitoring port to eth1 (SPAN interface)  
      i.	Change interface to eth1 in /usr/lib/inithooks/everyboot.d/88snortstart  
      ii.	Change interface to eth1 in /etc/snort/barnyard2.conf  
      iii.	Identify and kill snort and barnyard processes using "ps aux | grep snort"  
