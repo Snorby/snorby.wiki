@@ -24,7 +24,8 @@
      vii.	/usr/lib/inithooks/bin/oinkcode.py  
      viii.	/usr/lib/inithooks/bin/interface_select.py  
      ix.        /var/spool/cron/crontabs/root  
-     x.	        /root/crontmp  
+     x.	        /root/crontmp
+* /root/pulledpork-0.6.1/etc/pulledpork.conf (last line MUST reference “0.6.0” instead of “0.6.1”)
    F.	Openfpc - /usr/lib/inithooks/bin/interface_select.py contains a reference to version 0.4-267, which should be 0.6-314.  http://www.openfpc.org/home  
 i.	Change interface to eth1 in /etc/openfpc/openfpc-default.conf  
    G.	Add desired linux user accounts  
