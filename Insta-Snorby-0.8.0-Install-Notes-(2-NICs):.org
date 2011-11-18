@@ -34,7 +34,7 @@ Connect SPAN cable to eth1 interface
 1. Configure network interfaces to static IPs.  NOTE: I’ve experienced some odd DNS behavior and have had to reboot or restart the network interfaces twice before I was able to reach it.  There may be an Ubuntu bug associated with this behavior or I have un-support NICs.  
 1. Reboot the server using the Insta-Snorby configuration console  
 
-** Creating a TCPDump By-Pass File (BPF) to Ignore Specified Traffic
+** Creating a By-Pass File (BPF) to Ignore Specified Traffic
 1. cd /etc/snort
 1. vim ignore.bpf (to create file and insert the following)
 	not (src host 10.23.15.30 or src host 10.23.15.31)
