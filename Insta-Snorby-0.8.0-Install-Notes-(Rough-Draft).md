@@ -3,7 +3,7 @@
 ### Install Insta-Snorby by following the Insta-Snorby Configuration Console  
 1. Initially set eth0 as the Snort monitoring port
 1. Enter your Oinkcode  
-1. Install the security updates  
+1. Install the security updates
 ### SSH to the server and configure the following:  
 1. NTP – Edit /etc/ntp.conf (add your own ntp server)  
 1. Apache Ports – Edit /etc/apache2/ports.conf to disable listening on port 80 (if desired)  
