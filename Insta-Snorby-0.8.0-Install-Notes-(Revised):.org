@@ -56,7 +56,7 @@
 not (src host 10.23.15.30 or src host 10.23.15.31)
 1. vim snort.conf (to add the following lines under “Step #2”)
 
-Config bpf_file: ignore.bpf
+Config bpf_file: /etc/snort/ignore.bpf
 
 *** Manually Clear/Update Dashboard:  
 1. Cd to the main snorby directory (in my case it is /var/www/snorby) and execute these commands:
