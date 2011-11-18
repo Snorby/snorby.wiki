@@ -20,12 +20,12 @@
      iv.	Consider and edit all other lines with caution.  https://www.snort.org/docs  
      v.	Consider configuring a BPF file to dump undesired traffic  
    E.	Pulledpork 0.6.1 Fix (Still Testing) – This version of pulledpork contains an incorrect version reference to 0.5.0 in the following files:  
-     vi.	/usr/lib/inithooks/bin/pulledpork.py  
-     vii.	/usr/lib/inithooks/bin/oinkcode.py  
-     viii.	/usr/lib/inithooks/bin/interface_select.py  
-     ix.        /var/spool/cron/crontabs/root  
-     x.	        /root/crontmp
-* /root/pulledpork-0.6.1/etc/pulledpork.conf (last line MUST reference “0.6.0” instead of “0.6.1”)
+     i.	/usr/lib/inithooks/bin/pulledpork.py  
+     ii.	/usr/lib/inithooks/bin/oinkcode.py  
+     iii.	/usr/lib/inithooks/bin/interface_select.py  
+     iv.        /var/spool/cron/crontabs/root  
+     v.	        /root/crontmp
+     vi.        /root/pulledpork-0.6.1/etc/pulledpork.conf (last line MUST reference “0.6.0” instead of “0.6.1”)
    F.	Openfpc - /usr/lib/inithooks/bin/interface_select.py contains a reference to version 0.4-267, which should be 0.6-314.  http://www.openfpc.org/home  
 i.	Change interface to eth1 in /etc/openfpc/openfpc-default.conf  
    G.	Add desired linux user accounts  
