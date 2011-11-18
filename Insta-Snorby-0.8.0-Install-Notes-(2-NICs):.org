@@ -29,11 +29,11 @@
 ** Openfpc version reference
 1. /usr/lib/inithooks/bin/interface_select.py contains a reference to version 0.4-267, which should be 0.6-314.  http://www.openfpc.org/home  
 1. Change interface to eth1 in /etc/openfpc/openfpc-default.conf  
+** Final Steps
 1. Logout of SSH  
-Connect SPAN cable to eth1 interface  
+1. Connect SPAN cable to eth1 interface  
 1. Configure network interfaces to static IPs.  NOTE: I’ve experienced some odd DNS behavior and have had to reboot or restart the network interfaces twice before I was able to reach it.  There may be an Ubuntu bug associated with this behavior or I have un-support NICs.  
 1. Reboot the server using the Insta-Snorby configuration console  
-
 ** Creating a By-Pass File (BPF) to Ignore Specified Traffic
 1. vim /etc/snort/ignore.bpf (to create file and insert the following)
 
