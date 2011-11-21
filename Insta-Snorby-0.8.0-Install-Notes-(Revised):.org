@@ -51,9 +51,9 @@
 1. Login to Snorby web interface as snorby@snorby.org and configure Admin settings
 ** Other Procedures for your reference:
 *** Creating a By-Pass File (BPF) to Ignore Specified Traffic
-1. vim /etc/snort/ignore.bpf (to create file and insert the following)
+1. vim /etc/snort/ignore.bpf (to create file and insert tcpdump lines like the following)
 
-not (src host 10.23.15.30 or src host 10.23.15.31)
+not (src host 10.x.x.x or src host 10.x.x.x)
 1. vim snort.conf (to add the following lines under “Step #2”)
 
 Config bpf_file: /etc/snort/ignore.bpf
