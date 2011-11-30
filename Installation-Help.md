@@ -42,7 +42,7 @@ Compile ruby with
 
         gem install rails
 
-Download and compile git from: http://www.kernel.org/pub/software/scm/git/    current ver = 1.7.3
+Download and compile git from: http://git-scm.com/
 
 Untar and cd into the git dir
 
