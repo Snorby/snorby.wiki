@@ -26,12 +26,12 @@ Change the mysqld root password
         /usr/bin/mysqladmin -u root password 'new-password'
 
 Not tested yet but you may need to install yaml
-$ wget http://pyyaml.org/download/libyaml/yaml-0.1.4.tar.gz
-$ tar xzvf yaml-0.1.4.tar.gz
-$ cd yaml-0.1.4
-$ ./configure --prefix=/usr/local
-$ make
-$ make install
+        wget http://pyyaml.org/download/libyaml/yaml-0.1.4.tar.gz
+        tar xzvf yaml-0.1.4.tar.gz
+        cd yaml-0.1.4
+        ./configure --prefix=/usr/local
+        make
+        make install
 
 Download ruby from http://www.ruby-lang.org/en/downloads/
 
