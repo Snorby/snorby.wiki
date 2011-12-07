@@ -18,7 +18,8 @@
 [[Adding/Removing Users|Adding/Removing Users]]<br>
 [[Changing Passwords|Changing Passwords]]<br>
 [[Email Settings|Email Settings]]<br>
-[[Deploying with Nginx  (in progress)|Deploying with Apache]]<br>
+[[Deploying with Apache  (in progress)|Deploying with Apache]]<br>
+[[Deploying with Nginx  (in progress)|Deploying with Nginx]]<br>
 [[Adding Sensors  (in progress)|Adding Sensors]]<br>
 [[Snort Rule Updates  (in progress)|Snort Rule Updates]]<br>
 [[Rule Lookups|Rule Lookups]]<br>
