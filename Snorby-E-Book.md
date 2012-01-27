@@ -28,7 +28,7 @@
 ## Additional Material
 [[Migrating from BASE  (in progress)|Migrating from BASE]]<br>
 ## Troubleshooting
-[[Troubleshooting|Troubleshooting]]<br>
+[[Snorby Worker|Snorby Worker Troubleshooting]]<br>
 [[Manually Run Reports|Manually Run Reports]]<br>
 [[Community Support (Contact Us)|Community Support]]<br>
 ## Sys Admin/Developer Info
