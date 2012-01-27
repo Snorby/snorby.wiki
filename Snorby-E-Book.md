@@ -29,6 +29,7 @@
 [[Migrating from BASE  (in progress)|Migrating from BASE]]<br>
 ## Troubleshooting
 [[Troubleshooting|Troubleshooting]]<br>
+[[Manually Run Reports|Manually Run Reports]]<br>
 [[Community Support (Contact Us)|Community Support]]<br>
 ## Sys Admin/Developer Info
 [[Database Schema|Database Schema]]<br>
