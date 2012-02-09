@@ -16,14 +16,10 @@ sudo ./configure --prefix=/usr/local/ruby && sudo make &amp;&amp; sudo make inst
 Add path to binary Ruby files.&nbsp;You need to add in the PATH variable that path - /usr/local/ruby/bin, should look something like this: 
 <pre>sudo nano /etc/environment
 
-PATH="/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/ruby/bin"</pre> 
+PATH="/usr/local/ruby/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games"</pre> 
 Then run the source command for the file /etc/environment to apply changes. 
 <pre>source /etc/environment</pre> 
 
-Now create a symbolic link for ruby and gem program 
-<pre>sudo ln -s /usr/local/ruby/bin/ruby /usr/local/bin/ruby
-
-sudo ln -s /usr/local/ruby/bin/gem /usr/bin/gem</pre> 
 Ruby 1.9.2 already includes Rubygems, so you do not have to install it. 
 
 Check that Ruby is installed properly:&nbsp;You should see something like this:''ruby 1.9.2p290 (2011-07-09 revision 32553) [i686-linux]&nbsp;'' 
