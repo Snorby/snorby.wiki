@@ -30,6 +30,7 @@
 ## Troubleshooting
 [[Snorby Worker|Snorby Worker Troubleshooting]]<br>
 [[Manually Run Reports|Manually Run Reports]]<br>
+[[Database Commands|Database Commands]]<br>
 [[Community Support (Contact Us)|Community Support]]<br>
 ## Sys Admin/Developer Info
 [[Database Schema|Database Schema]]<br>
