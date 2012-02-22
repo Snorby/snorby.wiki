@@ -2,7 +2,7 @@ Snorby is a new and modern Snort IDS front-end. The basic fundamental concepts b
 
 Welcome to the snorby wiki! *Bare with us, this wiki is a work in progress.*
 
-[[Snorby E-Book (in progress)|Snorby E-Book]]
+[[Snorby E-Book|Snorby E-Book]]
 
 Install Instructions:
 
