@@ -14,7 +14,7 @@ Install Instructions:
 
 [[Install instructions for Fedora 15|Install Instructions for Fedora 15]]
 
-[[Automatic-Installation-of-Snorby-on-FreeBSD|Automatic Installation of Snorby on FreeBSD]]
+[[Automatic Installation of Snorby on FreeBSD|Automatic Installation of Snorby on FreeBSD]]
 
 [[Change Snort Barnyard interface on Insta Snorby 0.5 |Change Snort Barnyard interface on Insta Snorby 0.5]]
 
