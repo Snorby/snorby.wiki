@@ -1,5 +1,6 @@
 ** Insta-Snorby will no longer be supported in March, 2012. We recommend to use Security Onion
 
+** Prereq
 1. Put LAN connection on eth0 (management network interface)
 1. Have SPAN connection ready (will go on eth1)
 1. Have your Oinkcode handy 
