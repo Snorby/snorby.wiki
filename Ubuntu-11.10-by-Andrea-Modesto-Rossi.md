@@ -85,11 +85,6 @@ Edit and change data format field (line 9) from "2011-09-18 00:00:00.000000000Z"
 	- /usr/local/lib/ruby/gems/1.9.1/specifications/json-1.6.1.gemspec
 	- /usr/local/lib/ruby/gems/1.9.1/specifications/tilt-1.3.3.gemspec
 
-then:
-
-	sed -i s/"2011-09-18 00:00:00.000000000Z"/"2011-09-18"/g /usr/local/lib/ruby/gems/1.9.1/specifications/json-1.6.1.gemspec
-        sed -i s/"2011-08-25 00:00:00.000000000Z"/"2011-08-25"/g /usr/local/lib/ruby/gems/1.9.1/specifications/tilt-1.3.3.gemspec
-
 Update rubygems:
 	
  	 update_rubygems
@@ -97,28 +92,12 @@ Update rubygems:
 
 ## Installation of Snorby
 
-Go to /usr/local/src and download snorby_cas_authenticatable:
-
-	 cd /usr/local/src
-        git clone git://github.com/acmarques/snorby_cas_authenticatable.git
-
-Edit file Gemfile, search line 6 and replace ruby-debug with ruby-debug19:
-
-	cd /usr/local/src/snorby_cas_authenticatable
-	sed -i s/"ruby-debug"/"ruby-debug19"/g Gemfile
 	bundle install
 
 Download snorby source files:
 
 	cd /var/www/
 	git clone http://github.com/Snorby/snorby.git
-
-Update Gemfile and Gemfile.lock file:
-
-	sed -i s/"0.9.2"/"0.9.2.2"/g Gemfile
-	sed -i s/"0.9.2"/"0.9.2.2"/g Gemfile.lock
-        sed -i s/"~> 4.0"/"~> 4.1"/g Gemfile
-        sed -i s/"~> 4.0"/"~> 4.1"/g Gemfile.lock
 
 Then edit database information and change the password to access your mysql server: 
 
