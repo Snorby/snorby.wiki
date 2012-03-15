@@ -4,4 +4,7 @@ In the snort.conf, there should be a line that says you want to log to a local f
 
 Then barnyard2 needs to know what unified2 file you're using and where it's at: /usr/local/bin/barnyard2 -c /etc/barnyard2.conf -d /var/log/snort -f snort.log 
 
-Barnyard2 should also know the details of your database, and this is specified in barnyard2.conf: output database: log, mysql, dbname=snorby user=snort password=test 
+Barnyard2 should also know the details of your database, and this is specified in barnyard2.conf: output database: log, mysql, dbname=snorby user=snort password=test
+
+
+[[Back to Snorby E-Book|Snorby E-Book]]
