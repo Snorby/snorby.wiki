@@ -20,7 +20,7 @@
 [[Email Settings|Email Settings]]<br>
 [[Deploying with Apache  (in progress)|Deploying with Apache]]<br>
 [[Deploying with Nginx  (in progress)|Deploying with Nginx]]<br>
-[[Adding Sensors  (in progress)|Adding Sensors]]<br>
+[[Adding Sensors |Adding Sensors]]<br>
 [[Snort Rule Updates  (in progress)|Snort Rule Updates]]<br>
 [[Rule Lookups|Rule Lookups]]<br>
 [[Securing Snorby Install  (in progress)|Securing Snorby Install]]<br>
