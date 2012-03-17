@@ -58,10 +58,10 @@ Download Snort from: http://www.snort.org/snort-downloads. It should come with t
 <pre>
 tar -zxvf snort­2.9.0.5.tar.gz
 cd snort­-2.9.0.5/
-sudo ./configure ­­prefix=/usr/local/snort ­­enable­ipv6 ­­enable­gre \
-­­enable­mpls ­­enable­targetbased ­­enable­decoder­preprocessor­rules \
-­­enable­ppm ­­enable­perfprofiling ­­enable­zlib ­­enable­active­response \
-­­enable­normalizer ­­enable­reload ­­enable­react ­­enable­flexresp3
+sudo ./configure ­­prefix=/usr/local/snort ­­--enable-­ipv6 --­­enable-­gre \
+--­­enable-­mpls --­­enable­-targetbased ­--­enable­-decoder­preprocessor­rules \
+--­­enable-­ppm --­­enable-­perfprofiling --­­enable-­zlib --­­enable-­active­response \
+­­--enable-­normalizer ­--­enable-­reload --­­enable-­react --­­enable-­flexresp3
 sudo make
 sudo make install
 sudo mkdir /var/log/snort
