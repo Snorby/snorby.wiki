@@ -23,13 +23,13 @@
 [[Adding Sensors |Adding Sensors]]<br>
 [[Snort Rule Updates  (in progress)|Snort Rule Updates]]<br>
 [[Rule Lookups|Rule Lookups]]<br>
-[[Securing Snorby Install  (in progress)|Securing Snorby Install]]<br>
 [[Increasing Snorby Performance  (in progress)|Increasing Snorby Performance]]<br>
 ## Updating
 [[Updating Snorby|Updating Snorby]]<br>
 ## Additional Material
 [[Migrating from BASE  (in progress)|Migrating from BASE]]<br>
 ## Troubleshooting
+[[Alerts Not Showing|Alerts Not Showing]]<br>
 [[Snorby Worker|Snorby Worker Troubleshooting]]<br>
 [[Manually Run Reports|Manually Run Reports]]<br>
 [[Database Commands|Database Commands]]<br>
