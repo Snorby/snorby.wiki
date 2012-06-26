@@ -15,3 +15,5 @@ Barnyard2 should also know the details of your database, and this is specified i
 ** Be sure to check that the database name is correct (usually the correct database is 'snorby', but people often accidentally leave it at 'snort'). **
 
 If the configuration seems correct, then try www.testmyids.com again.
+
+[[Back to Snorby E-Book|Snorby E-Book]]
