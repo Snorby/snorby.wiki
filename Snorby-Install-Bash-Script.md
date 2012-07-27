@@ -99,10 +99,10 @@
 	echo "Installing and setting up Apache..."
 	aptitude install -y apache2 > /dev/null
 	gem1.9.1 install passenger > /dev/null
-	/var/lib/gems/1.9.1/gems/passenger-3.0.12/bin/passenger-install-apache2-module -a > /dev/null
+	/var/lib/gems/1.9.1/gems/passenger-3.0.14/bin/passenger-install-apache2-module -a > /dev/null
 	if [[ $? != 0 ]]; then exit 1; fi
-	echo "LoadModule passenger_module /var/lib/gems/1.9.1/gems/passenger-3.0.12/ext/apache2/mod_passenger.so" > /etc/apache2/mods-available/passenger.load
-	echo -e "PassengerRoot /var/lib/gems/1.9.1/gems/passenger-3.0.12\nPassengerRuby /usr/bin/ruby1.9.1" > /etc/apache2/mods-available/passenger.conf
+	echo "LoadModule passenger_module /var/lib/gems/1.9.1/gems/passenger-3.0.14/ext/apache2/mod_passenger.so" > /etc/apache2/mods-available/passenger.load
+	echo -e "PassengerRoot /var/lib/gems/1.9.1/gems/passenger-3.0.14\nPassengerRuby /usr/bin/ruby1.9.1" > /etc/apache2/mods-available/passenger.conf
 	a2enmod passenger > /dev/null
 	echo -e "<VirtualHost *:80>\n  ServerAdmin ${MAILTO}\n  ServerName ${SRVNAME}\n  DocumentRoot ${WWW_DIR}/snorby/public\n\n  <Directory \"${WWW_DIR}/snorby/public\">\n    AllowOverride all\n    Options -MultiViews\n  </Directory>\n\n</VirtualHost>\n\nPassengerPreStart http://${SRVNAME}" > /etc/apache2/sites-available/snorby
 	a2dissite default > /dev/null
