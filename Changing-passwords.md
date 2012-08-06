@@ -8,9 +8,32 @@ Finish by clicking Update Settings.
 
 ## Unknown Password
 
+### Database Method.
 If you lock yourself out of Snorby, you can restart it via the database.
 
 The following resets the Administrator password to "snorby".
 <pre>UPDATE users SET encrypted_password = "$2a$10$UV6KntR7lkCuDSod7hmD9.MLqQ84lucBVi4kI4AobZx.z7WjySWnm", password_salt = "$2a$10$UV6KntR7lkCuDSod7hmD9." WHERE name = "Administrator";</pre>
 
+### Rails Console Method
+Step 1.
+Note: your method of launching rails console in production may be significantly different.
+```shell
+/usr/local/www/snorby/$> script/rails c
+```
+
+-or- 
+
+```shell
+/usr/local/www/snorby/$>  sudo -u www RAILS_ENV="production" bundle exec script/rails c
+```
+
+Step 2.
+Using rails console.
+
+```ruby
+u = User_find_by_email("foo@bar.com")
+u.password="NewUnencryptedPassword123"
+u.password_confirmation="NewUnencryptedPassword123"
+u.save
+```
 [[Back to Snorby E-Book|Snorby E-Book]]
