@@ -16,6 +16,7 @@ The following resets the Administrator password to "snorby".
 
 ### Rails Console Method
 Step 1.
+
 Note: your method of launching rails console in production may be significantly different.
 ```shell
 /usr/local/www/snorby/$> script/rails c
