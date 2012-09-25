@@ -32,7 +32,7 @@ Step 2.
 Using rails console.
 
 ```ruby
-u = User_find_by_email("foo@bar.com")
+u = User.find_by_email("foo@bar.com")
 u.password="NewUnencryptedPassword123"
 u.password_confirmation="NewUnencryptedPassword123"
 u.save
