@@ -1,6 +1,6 @@
 Snorby is a new and modern Snort IDS front-end. The basic fundamental concepts behind snorby are simplicity and power. The project goal is to create a free, open source and highly competitive application for network monitoring for both private and enterprise use.
 
-Welcome to the snorby wiki! *Bare with us, this wiki is a work in progress.*
+Welcome to the snorby wiki! *Bear with us, this wiki is a work in progress.*
 
 [[Snorby E-Book|Snorby E-Book]]
 
