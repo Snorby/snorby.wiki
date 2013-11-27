@@ -8,7 +8,7 @@ Snort
 Snorby  
 Pulled Pork  
 Barnyard2  
-Apache22  
+Apache2 
 MySQL  
 
 This now lives on github: 
