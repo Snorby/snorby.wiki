@@ -11,6 +11,7 @@ Barnyard2
 Apache22  
 MySQL  
 
-Current version is 0.3.7: [snorbyInstall.sh](http://www.daemon-security.com/snorbyInstall.sh)
+This now lives on github: 
+[snorby-bsd] (https://github.com/shirkdog/snorby-bsd)
 
-[[http://www.daemon-security.com/bsd-snort.html]]
+Current version is 0.4.6
