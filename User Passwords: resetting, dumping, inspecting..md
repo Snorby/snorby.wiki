@@ -6,6 +6,22 @@ Login to your Snorby instance and go to "Settings". You'll be prompted for your 
 
 Finish by clicking Update Settings.
 
+## Dumping Users Table for backups
+
+Dumping Users from localhost Snorby Database using 'userinteraction' password
+
+`mysqldump -u root -p snorby users > sqlusers.db`
+
+Restoring Users from localhost Snorby Database using 'userinteraction' password
+
+`mysql -u root -p snorby < sqlusers.db`
+
+### More complex connection string that might be used in migrations.
+
+AWS Migration Restoration after db:setup task is ran. 
+
+`mysql -h snorbydb.a123j7aaf5rtg.us-east-1.rds.amazonaws.com --database=snorby -u snorby --password=sn0rBys3cr3tstuff < snorby_users.backup_epoch.sql`
+
 ## Reseting a User's Password on the CLI
 
 ### Rails Console Method
