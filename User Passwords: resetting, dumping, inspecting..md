@@ -22,10 +22,9 @@ AWS Migration Restoration after db:setup task is ran.
 
 `mysql -h snorbydb.a123j7aaf5rtg.us-east-1.rds.amazonaws.com --database=snorby -u snorby --password=sn0rBys3cr3tstuff < snorby_users.backup_epoch.sql`
 
-## Reseting a User's Password on the CLI
+## Reseting a User's Password on the CLI using Rails Console
 
-### Rails Console Method
-Step 1.
+### Launch Rails Console
 
 Note: your method of launching rails console in production may be significantly different.
 ```shell
@@ -34,12 +33,13 @@ Note: your method of launching rails console in production may be significantly 
 
 -or- 
 
+Modern Bundle execution wrapper of rails gem bin
+
 ```shell
 /usr/local/www/snorby/$>  sudo -u www RAILS_ENV="production" bundle exec script/rails c
 ```
 
-Step 2.
-Using rails console to reset user's password.
+#### Using Rail's Console to reset user's password.
 
 ```ruby
 u = User.find_by_email("foo@bar.com")
