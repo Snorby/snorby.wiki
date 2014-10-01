@@ -29,7 +29,7 @@ Note: your method of launching rails console in production may be significantly 
 ```
 
 Step 2.
-Using rails console.
+Using rails console to reset user's password.
 
 ```ruby
 u = User.find_by_email("foo@bar.com")
@@ -37,4 +37,12 @@ u.password="NewUnencryptedPassword123"
 u.password_confirmation="NewUnencryptedPassword123"
 u.save
 ```
+### Default Snorby Password
+
+As a reference the snorby administrator is inserted via a datamapper database rake seed task `db/seeds.rb`.
+
+```ruby
+User.create(:name => 'Administrator', :email => 'snorby@snorby.org', :password => 'snorby', :password_confirmation => 'snorby', :admin => true)
+```
+
 [[Back to Snorby E-Book|Snorby E-Book]]
