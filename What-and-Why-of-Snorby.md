@@ -2,7 +2,7 @@
 
 Snorby is a front end web application (scripted in Ruby on Rails) for any application that logs events in the unified2 binary output format.
 
-It is important to understand Snorby is a front end for other applications, because the administration of your Intrusion Detection System (IDS) (ie.: Snort, Saga, Suricata), will not always be done through the Snorby interface. It is important you become familiar with the underlying IDS for proper tuning and updating.
+It is important to understand that Snorby is a front end for other applications, and that the administration of your Intrusion Detection System (IDS) (ie.: Snort, Saga, Suricata), will not always be done through the Snorby interface. It is important that you become familiar with the underlying IDS for proper tuning and updating.
 
 ## Why Snorby?
 
