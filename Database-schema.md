@@ -4,6 +4,7 @@
 +------------------+
 | Tables_in_snorby |
 +------------------+
+
 | [[caches|caches]]           |
 | [[classifications|classifications]]  |
 | [[daily_caches|daily-caches]]     |
@@ -31,6 +32,5 @@
 | [[tcphdr|tcphdr]]           |
 | [[udphdr|udphdr]]           |
 | [[users|users]]            |
-+------------------+
 
 [[Back to Snorby E-Book|Snorby E-Book]]
