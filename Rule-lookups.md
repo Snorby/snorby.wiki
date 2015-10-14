@@ -4,7 +4,7 @@ Lookup sources are available within the event show view via the source & destina
 
 Snort rules:
 
-http://www.snortid.com/snortid.asp?QueryId=$$gid$$:$$sid$$
+https://www.snort.org/search?query=$$sid$$
 
 For the VRT ruleset, set Lookup source url to:
 
