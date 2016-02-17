@@ -24,7 +24,7 @@ Install Instructions:
 
 ###Helpful links
 
-[[Official Website|http://www.snorby.org]]
+[[Official Website|https://github.com/Snorby/snorby/wiki]]
 
 [[Snort Official Website|http://www.snort.org]]
 
