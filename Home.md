@@ -36,4 +36,4 @@ Install Instructions:
 
 If you find a bug or a problem please post it on the snorby issues page. If you need help with something, please use google groups. I check both regularly and get emails when anything happens, so that is the best place to get help. This also benefits other people in the future with the same questions / problems. Thank you.
 
-*Copyright (c) 2010 Dustin Webber  [http://www.Snorby.org], released under the GPL license*
+*Copyright (c) 2010 Dustin Webber  [http://https://github.com/Snorby/snorby/wiki], released under the GPL license*
