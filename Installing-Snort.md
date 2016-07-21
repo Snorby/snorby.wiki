@@ -84,7 +84,7 @@ Again, this is the preferred method. Edit /etc/snort/snort.conf to make a line t
 
 <pre>output unified2: filename snort.out, limit 128</pre>
 
-And sure any other lines that start with "output database:" are commented out (that they have a # in front of it).
+And ensure any other lines that start with "output database:" are commented out (that they have a # in front of it).
 
 ### Logging Snort to a Mysql Database
 
