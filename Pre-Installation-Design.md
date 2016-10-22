@@ -41,9 +41,9 @@ You can either have your IDS log to the database directly, or use barnyard2 (htt
 
 ### Picking a ruleset
 
-Emerging Threats (http://www.emergingthreats.com/) - great for knowing a system is compromised. It's free, and anyone can contribute. Supports Suricata and Snort.
-Emerging Threats Pro (http://www.emergingthreatspro.com/) - paid subscription, adds more signatures developed by the company's security researchers
-VRT (http://www.snort.org/vrt) - They have a personal and business subscription, both require purchasing the ruleset. The personal ruleset is very cheap. VRT mostly tries to detect shellcode and attacks while they're happening.
+Emerging Threats (http://www.emergingthreats.com/ ***link is dead***) - great for knowing a system is compromised. It's free, and anyone can contribute. Supports Suricata and Snort.
+Emerging Threats Pro (http://www.emergingthreatspro.com/ ***link is dead***) - paid subscription, adds more signatures developed by the company's security researchers
+Talos (http://www.snort.org/talos) - They have a personal and business subscription, both require purchasing the ruleset. The personal ruleset is very cheap. Talos mostly tries to detect shellcode and attacks while they're happening.
 
 ### Multiple sensors, centralizing logging and Snorby
 
