@@ -1,6 +1,6 @@
 ## Change Admin
 
-Remember, the default user is "snorby@snorby.org" and the password is "snorby". You'll want to change this immediately after installation.
+Remember, the default user is "snorby@snorby.org" or "snorby@example.com" and the password is "snorby". You'll want to change this immediately after installation.
 
 Login to your Snorby instance and go to "Settings". You'll be prompted for the administrator's name, email, 
 password. Please change this information.
