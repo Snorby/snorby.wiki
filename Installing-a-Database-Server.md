@@ -8,7 +8,7 @@ The easiest method for installing mysql is through APT. We're going to use that 
 
 Make sure you have root, or sudo, access and type at the command prompt:
 
-<pre>sudo mysql-server libmysqlclient16­dev</pre>
+<pre>sudo apt-get install mysql-server default-libmysqlclient-dev</pre>
 
 Start mysql with:
 
